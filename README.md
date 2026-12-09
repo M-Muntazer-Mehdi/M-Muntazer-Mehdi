@@ -5,17 +5,23 @@
 
 </div>
 
-<p align="center">
-I'm a full-stack software engineer who builds AI-governance, marketplace and mobile platforms end-to-end — from the data model to the UI. Currently deepening AI-integration patterns and systems architecture.
-</p>
+> 👋 I'm a full-stack software engineer who turns an ambiguous problem into a shipped system — usually one engineer, start to finish.
+>
+> **What that's meant in practice:**
+> - Designing the data model and system boundaries *before* a line of UI — multi-tenant schemas, booking/escrow state machines, row-level security from day one
+> - Shipping across the whole stack myself: backend APIs, mobile apps, and the web front end that sits on top of them
+> - Integrating LLMs with actual guardrails — tiered providers, verification passes, semantic de-duplication — not a single unguarded API call
+> - Staying with a feature after launch: real usage finds the edge cases, and I ship the fix, not a ticket
+>
+> Right now: deepening AI-integration patterns and systems architecture.
 
 <p align="center">
 <img src="https://komarev.com/ghpvc/?username=m-muntazer-mehdi&label=Profile+views&color=C7975F&style=flat-square" alt="Profile views" />
 &nbsp;
 <a href="mailto:muntazer.mehdi.rizvi@gmail.com"><img src="https://img.shields.io/badge/Email-8B6239?style=flat-square&logo=gmail&logoColor=white" /></a>
 <a href="https://www.muntazermehdi.com/"><img src="https://img.shields.io/badge/Portfolio-9C7A4A?style=flat-square&logo=googlechrome&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/muntazer-mehdi-721418291/"><img src="https://img.shields.io/badge/LinkedIn-C7975F?style=flat-square&logo=linkedin&logoColor=white" /></a>
-<a href="https://instagram.com/triple_m.r"><img src="https://img.shields.io/badge/Instagram-754F27?style=flat-square&logo=instagram&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/muntazer-mehdi-721418291/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+<a href="https://instagram.com/triple_m.r"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" /></a>
 </p>
 
 <br/>
