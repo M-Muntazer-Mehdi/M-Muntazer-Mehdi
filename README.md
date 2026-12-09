@@ -90,11 +90,17 @@
 ### Roley
 An AI-assisted business &amp; finance app — 19 screens, 44 serverless Cloud Functions, built solo across mobile, backend and a companion website. Includes a real shipped → broke-in-production → fixed → redesigned feature arc, not just a demo.
 
+<a href="https://www.roley.app/"><img src="https://img.shields.io/badge/Website-C7975F?style=flat-square&logo=googlechrome&logoColor=white" /></a>
+<a href="https://apps.apple.com/us/app/roley/id6759582343"><img src="https://img.shields.io/badge/App_Store-C7975F?style=flat-square&logo=appstore&logoColor=white" /></a>
+<a href="https://play.google.com/store/apps/details?id=com.roley"><img src="https://img.shields.io/badge/Google_Play-C7975F?style=flat-square&logo=googleplay&logoColor=white" /></a>
+
 </td>
 <td width="50%" valign="top">
 
 ### MeetMyPro
 An on-demand services marketplace — separate customer and pro mobile apps, a booking/escrow backend, 47 database migrations, a CI pipeline, and e2e tests that run against a live database, not mocks.
+
+<img src="https://img.shields.io/badge/In_testing-2B2420?style=flat-square&labelColor=0D0906" />
 
 </td>
 </tr>
@@ -104,11 +110,15 @@ An on-demand services marketplace — separate customer and pro mobile apps, a b
 ### RWAI
 An AI-governance and compliance training platform — microlearning content with a personalization engine that adapts courses and pacing per learner.
 
+<a href="https://www.responsiblewithai.com/"><img src="https://img.shields.io/badge/Website-AD7A45?style=flat-square&logo=googlechrome&logoColor=white" /></a>
+
 </td>
 <td width="50%" valign="top">
 
 ### GVRN
 An AI-governance platform for professional-services firms (surveyors, valuers) — a central register, compliance mapping, and automated document generation.
+
+<a href="https://vidos-framework.vercel.app/"><img src="https://img.shields.io/badge/Website-AD7A45?style=flat-square&logo=googlechrome&logoColor=white" /></a>
 
 </td>
 </tr>
@@ -118,17 +128,22 @@ An AI-governance platform for professional-services firms (surveyors, valuers) �
 ### PakRiceMarket
 A B2B rice-trading marketplace — a mobile app for buyers and sellers alongside a separate admin panel for managing listings, orders and vendors.
 
+<a href="https://play.google.com/store/apps/details?id=com.pakricemarket"><img src="https://img.shields.io/badge/Google_Play-8B6239?style=flat-square&logo=googleplay&logoColor=white" /></a>
+
 </td>
 <td width="50%" valign="top">
 
 ### BackPack Buddies
 A cross-platform social travel app — trip planning and itinerary sharing, built with Flutter and Firebase.
 
+<a href="https://apps.apple.com/us/app/backpack-buddies/id6504427462"><img src="https://img.shields.io/badge/App_Store-8B6239?style=flat-square&logo=appstore&logoColor=white" /></a>
+<a href="https://play.google.com/store/apps/details?id=com.backpackers.app"><img src="https://img.shields.io/badge/Google_Play-8B6239?style=flat-square&logo=googleplay&logoColor=white" /></a>
+
 </td>
 </tr>
 </table>
 
-<sub>Private client and product repos — described here, not linked, since most aren't public.</sub>
+<sub>MeetMyPro is in closed testing — no public link yet. Everything else above is live.</sub>
 
 <br/>
 
