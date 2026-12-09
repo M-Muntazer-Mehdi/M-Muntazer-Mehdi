@@ -169,6 +169,15 @@ A cross-platform social travel app — trip planning and itinerary sharing, buil
 </p>
 
 <p align="center">
+  <img title="Profile summary" alt="profile summary" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=M-Muntazer-Mehdi&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img title="Stats" alt="stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=M-Muntazer-Mehdi&theme=tokyonight" width="48%" />
+  <img title="Top languages by commit" alt="top languages" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=M-Muntazer-Mehdi&theme=tokyonight" width="48%" />
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/M-Muntazer-Mehdi/M-Muntazer-Mehdi/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/M-Muntazer-Mehdi/M-Muntazer-Mehdi/output/github-contribution-grid-snake.svg" />
