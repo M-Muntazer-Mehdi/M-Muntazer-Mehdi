@@ -1,30 +1,33 @@
 <svg width="1200" height="320" viewBox="0 0 1200 320" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0a0c10"/>
-      <stop offset="100%" stop-color="#0d1117"/>
+      <stop offset="0%" stop-color="#140f0a"/>
+      <stop offset="100%" stop-color="#1c150e"/>
     </linearGradient>
-    <radialGradient id="meshA" cx="88%" cy="6%" r="60%">
-      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.2"/>
-      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    <radialGradient id="meshA" cx="90%" cy="8%" r="60%">
+      <stop offset="0%" stop-color="#d9a569" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#d9a569" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="meshB" cx="4%" cy="96%" r="50%">
-      <stop offset="0%" stop-color="#10b981" stop-opacity="0.13"/>
-      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#6b4423" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#6b4423" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#10b981"/>
-      <stop offset="50%" stop-color="#3b82f6"/>
-      <stop offset="100%" stop-color="#8b5cf6"/>
+      <stop offset="0%" stop-color="#e9d3ac"/>
+      <stop offset="50%" stop-color="#c7975f"/>
+      <stop offset="100%" stop-color="#6e4a26"/>
     </linearGradient>
     <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#ffffff" stroke-opacity="0.025" stroke-width="1"/>
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#ffffff" stroke-opacity="0.02" stroke-width="1"/>
     </pattern>
     <filter id="cardShadow" x="-30%" y="-30%" width="160%" height="160%">
-      <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#000000" flood-opacity="0.35"/>
+      <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#000000" flood-opacity="0.4"/>
     </filter>
-    <filter id="cubeShadow" x="-60%" y="-60%" width="220%" height="220%">
-      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.5"/>
+    <filter id="cubeShadow" x="-80%" y="-80%" width="260%" height="260%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+    <filter id="softBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8"/>
     </filter>
   </defs>
 
@@ -33,153 +36,150 @@
   <rect width="1200" height="320" fill="url(#meshA)"/>
   <rect width="1200" height="320" fill="url(#meshB)"/>
 
-  <!-- ambient background isometric cube cluster (depth texture) -->
-  <g opacity="0.16">
-    <g transform="translate(1040,70) scale(2.1)">
-      <path d="M 0,-14 L 24,0 L 0,14 L -24,0 Z" fill="#60a5fa"/>
-      <path d="M -24,0 L 0,14 L 0,46 L -24,32 Z" fill="#3b82f6"/>
-      <path d="M 24,0 L 0,14 L 0,46 L 24,32 Z" fill="#1d4ed8"/>
-    </g>
-    <g transform="translate(975,135) scale(1.6)">
-      <path d="M 0,-14 L 24,0 L 0,14 L -24,0 Z" fill="#34d399"/>
-      <path d="M -24,0 L 0,14 L 0,46 L -24,32 Z" fill="#10b981"/>
-      <path d="M 24,0 L 0,14 L 0,46 L 24,32 Z" fill="#047857"/>
-    </g>
-  </g>
-
-  <line x1="596" y1="40" x2="596" y2="280" stroke="#30363d" stroke-width="1" stroke-opacity="0.6"/>
+  <line x1="596" y1="40" x2="596" y2="280" stroke="#3a2d20" stroke-width="1" stroke-opacity="0.7"/>
 
   <!-- LEFT: developer identity -->
   <g transform="translate(56,0)">
-    <text x="0" y="52" font-family="'SF Mono',Consolas,monospace" font-size="13" font-weight="600" fill="#3b82f6">@M-Muntazer-Mehdi</text>
+    <text x="0" y="52" font-family="'SF Mono',Consolas,monospace" font-size="13" font-weight="600" fill="#d9a569">@M-Muntazer-Mehdi</text>
 
-    <text x="0" y="104" font-family="Arial,Helvetica,sans-serif" font-size="44" font-weight="800" fill="#f0f3f8">Muntazer Mehdi</text>
+    <text x="0" y="104" font-family="Arial,Helvetica,sans-serif" font-size="44" font-weight="800" fill="#f2e9dc">Muntazer Mehdi</text>
 
-    <text x="0" y="134" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#8b949e">Full-Stack &amp; Mobile Engineer</text>
+    <text x="0" y="134" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#b8a68c">Full-Stack &amp; Mobile Engineer</text>
 
-    <text x="0" y="174" font-family="Arial,Helvetica,sans-serif" font-size="13.5" fill="#8b949e">I build AI-governance, marketplace and mobile</text>
-    <text x="0" y="194" font-family="Arial,Helvetica,sans-serif" font-size="13.5" fill="#8b949e">platforms — end-to-end, from the database to the UI.</text>
+    <text x="0" y="174" font-family="Arial,Helvetica,sans-serif" font-size="13.5" fill="#b8a68c">I build AI-governance, marketplace and mobile</text>
+    <text x="0" y="194" font-family="Arial,Helvetica,sans-serif" font-size="13.5" fill="#b8a68c">platforms — end-to-end, from the database to the UI.</text>
 
     <!-- interest tags -->
     <g transform="translate(0,216)" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="600">
       <g>
-        <rect width="100" height="28" rx="14" fill="#11161d" stroke="#30363d"/>
-        <text x="50" y="18" text-anchor="middle" fill="#c9d1d9">AI systems</text>
+        <rect width="100" height="28" rx="14" fill="#1c150f" stroke="#4a3d30"/>
+        <text x="50" y="18" text-anchor="middle" fill="#d8c9b5">AI systems</text>
       </g>
       <g transform="translate(110,0)">
-        <rect width="112" height="28" rx="14" fill="#11161d" stroke="#30363d"/>
-        <text x="56" y="18" text-anchor="middle" fill="#c9d1d9">Marketplaces</text>
+        <rect width="112" height="28" rx="14" fill="#1c150f" stroke="#4a3d30"/>
+        <text x="56" y="18" text-anchor="middle" fill="#d8c9b5">Marketplaces</text>
       </g>
       <g transform="translate(232,0)">
-        <rect width="98" height="28" rx="14" fill="#11161d" stroke="#30363d"/>
-        <text x="49" y="18" text-anchor="middle" fill="#c9d1d9">Mobile apps</text>
+        <rect width="98" height="28" rx="14" fill="#1c150f" stroke="#4a3d30"/>
+        <text x="49" y="18" text-anchor="middle" fill="#d8c9b5">Mobile apps</text>
       </g>
     </g>
 
     <g transform="translate(0,262)">
-      <circle cx="5" cy="5" r="5" fill="#3fb950">
+      <circle cx="5" cy="5" r="5" fill="#d9a569">
         <animate attributeName="opacity" values="1;0.5;1" dur="2.2s" repeatCount="indefinite"/>
       </circle>
-      <text x="18" y="9" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="600" fill="#3fb950">CURRENTLY SHIPPING</text>
+      <text x="18" y="9" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="600" fill="#d9a569">CURRENTLY SHIPPING</text>
     </g>
   </g>
 
-  <!-- RIGHT: core stack, top 10 -->
-  <g transform="translate(632,40)">
-    <text x="0" y="0" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" letter-spacing="2" fill="#6e7681">CORE STACK — TOP 10</text>
+  <!-- CENTER: prominent isometric 3D cube staircase, in the photo's own palette -->
+  <g transform="translate(470,185)">
+    <ellipse cx="0" cy="48" rx="118" ry="20" fill="#000000" opacity="0.45" filter="url(#softBlur)"/>
+  </g>
 
-    <!-- floating 3D cube accent, foreground -->
-    <g filter="url(#cubeShadow)">
-      <g transform="translate(470,-18)">
-        <path d="M 0,-13 L 22,0 L 0,13 L -22,0 Z" fill="#a78bfa"/>
-        <path d="M -22,0 L 0,13 L 0,42 L -22,29 Z" fill="#8b5cf6"/>
-        <path d="M 22,0 L 0,13 L 0,42 L 22,29 Z" fill="#6d28d9"/>
-        <animateTransform attributeName="transform" type="translate" values="470,-18; 470,-24; 470,-18" dur="3.4s" repeatCount="indefinite" additive="sum"/>
-      </g>
+  <g filter="url(#cubeShadow)">
+    <!-- cube 1: cream/background tone -->
+    <g transform="translate(430,210)">
+      <animateTransform attributeName="transform" type="translate" values="430,210; 430,202; 430,210" dur="3.6s" repeatCount="indefinite"/>
+      <path d="M 0,-46 L 40,-23 L 0,0 L -40,-23 Z" fill="#efdebb"/>
+      <path d="M -40,-23 L 0,0 L 0,47 L -40,24 Z" fill="#cdab79"/>
+      <path d="M 40,-23 L 0,0 L 0,47 L 40,24 Z" fill="#9c7a4a"/>
+      <path d="M 0,-46 L 40,-23 L 0,0 L -40,-23 Z" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="1"/>
     </g>
+    <!-- cube 2: camel/jacket tone -->
+    <g transform="translate(505,150)">
+      <animateTransform attributeName="transform" type="translate" values="505,150; 505,142; 505,150" dur="4.1s" repeatCount="indefinite"/>
+      <path d="M 0,-46 L 40,-23 L 0,0 L -40,-23 Z" fill="#d7ab6f"/>
+      <path d="M -40,-23 L 0,0 L 0,47 L -40,24 Z" fill="#ad7a45"/>
+      <path d="M 40,-23 L 0,0 L 0,47 L 40,24 Z" fill="#754f27"/>
+      <path d="M 0,-46 L 40,-23 L 0,0 L -40,-23 Z" fill="none" stroke="#ffffff" stroke-opacity="0.3" stroke-width="1"/>
+    </g>
+    <!-- cube 3: black/shirt tone -->
+    <g transform="translate(580,90)">
+      <animateTransform attributeName="transform" type="translate" values="580,90; 580,82; 580,90" dur="3.1s" repeatCount="indefinite"/>
+      <path d="M 0,-46 L 40,-23 L 0,0 L -40,-23 Z" fill="#524539"/>
+      <path d="M -40,-23 L 0,0 L 0,47 L -40,24 Z" fill="#2e2620"/>
+      <path d="M 40,-23 L 0,0 L 0,47 L 40,24 Z" fill="#161210"/>
+      <path d="M 0,-46 L 40,-23 L 0,0 L -40,-23 Z" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1"/>
+    </g>
+  </g>
+
+  <!-- RIGHT: core stack, top 10 (monochrome warm-tone icon cards) -->
+  <g transform="translate(632,40)">
+    <text x="0" y="0" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" letter-spacing="2" fill="#8a7a63">CORE STACK — TOP 10</text>
 
     <g transform="translate(0,18)">
-      <!-- TypeScript -->
       <g filter="url(#cardShadow)">
-        <rect width="92" height="72" rx="10" fill="#11161d" stroke="#1f2630"/>
-        <rect x="14" y="12" width="22" height="22" rx="5" fill="#3178C6"/>
-        <text x="25" y="28" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="10.5" font-weight="800" fill="#ffffff">TS</text>
-        <text x="14" y="58" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" fill="#e6edf3">TypeScript</text>
+        <rect width="92" height="72" rx="10" fill="#1c150f" stroke="#3a2d20"/>
+        <rect x="14" y="12" width="22" height="22" rx="5" fill="#d9a569"/>
+        <text x="25" y="28" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="10.5" font-weight="800" fill="#1c150f">TS</text>
+        <text x="14" y="58" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" fill="#e9dcc8">TypeScript</text>
       </g>
-      <!-- React -->
       <g transform="translate(102,0)" filter="url(#cardShadow)">
-        <rect width="92" height="72" rx="10" fill="#11161d" stroke="#1f2630"/>
+        <rect width="92" height="72" rx="10" fill="#1c150f" stroke="#3a2d20"/>
         <g transform="translate(25,23)">
-          <ellipse rx="11" ry="4.4" fill="none" stroke="#61DAFB" stroke-width="1.6"/>
-          <ellipse rx="11" ry="4.4" fill="none" stroke="#61DAFB" stroke-width="1.6" transform="rotate(60)"/>
-          <ellipse rx="11" ry="4.4" fill="none" stroke="#61DAFB" stroke-width="1.6" transform="rotate(120)"/>
-          <circle r="2.6" fill="#61DAFB"/>
+          <ellipse rx="11" ry="4.4" fill="none" stroke="#c7975f" stroke-width="1.6"/>
+          <ellipse rx="11" ry="4.4" fill="none" stroke="#c7975f" stroke-width="1.6" transform="rotate(60)"/>
+          <ellipse rx="11" ry="4.4" fill="none" stroke="#c7975f" stroke-width="1.6" transform="rotate(120)"/>
+          <circle r="2.6" fill="#c7975f"/>
         </g>
-        <text x="14" y="58" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" fill="#e6edf3">React / Next</text>
+        <text x="14" y="58" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" fill="#e9dcc8">React / Next</text>
       </g>
-      <!-- React Native -->
       <g transform="translate(204,0)" filter="url(#cardShadow)">
-        <rect width="92" height="72" rx="10" fill="#11161d" stroke="#1f2630"/>
+        <rect width="92" height="72" rx="10" fill="#1c150f" stroke="#3a2d20"/>
         <g transform="translate(25,23)">
-          <rect x="-7" y="-11" width="14" height="22" rx="3" fill="none" stroke="#61DAFB" stroke-width="1.6"/>
-          <ellipse rx="11" ry="4" fill="none" stroke="#61DAFB" stroke-width="1.2" transform="rotate(30)"/>
-          <ellipse rx="11" ry="4" fill="none" stroke="#61DAFB" stroke-width="1.2" transform="rotate(-30)"/>
+          <rect x="-7" y="-11" width="14" height="22" rx="3" fill="none" stroke="#c7975f" stroke-width="1.6"/>
+          <ellipse rx="11" ry="4" fill="none" stroke="#c7975f" stroke-width="1.2" transform="rotate(30)"/>
+          <ellipse rx="11" ry="4" fill="none" stroke="#c7975f" stroke-width="1.2" transform="rotate(-30)"/>
         </g>
-        <text x="14" y="58" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" fill="#e6edf3">React Native</text>
+        <text x="14" y="58" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" fill="#e9dcc8">React Native</text>
       </g>
-      <!-- Node/Nest -->
       <g transform="translate(306,0)" filter="url(#cardShadow)">
-        <rect width="92" height="72" rx="10" fill="#11161d" stroke="#1f2630"/>
-        <path d="M25 12 L35 17.5 L35 28.5 L25 34 L15 28.5 L15 17.5 Z" fill="none" stroke="#3fb950" stroke-width="1.8"/>
-        <text x="14" y="58" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" fill="#e6edf3">Node / Nest</text>
+        <rect width="92" height="72" rx="10" fill="#1c150f" stroke="#3a2d20"/>
+        <path d="M25 12 L35 17.5 L35 28.5 L25 34 L15 28.5 L15 17.5 Z" fill="none" stroke="#8b6239" stroke-width="1.8"/>
+        <text x="14" y="58" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" fill="#e9dcc8">Node / Nest</text>
       </g>
-      <!-- Postgres/Supabase -->
       <g transform="translate(408,0)" filter="url(#cardShadow)">
-        <rect width="92" height="72" rx="10" fill="#11161d" stroke="#1f2630"/>
-        <g transform="translate(25,23)" stroke="#3ECF8E" stroke-width="1.6" fill="none">
+        <rect width="92" height="72" rx="10" fill="#1c150f" stroke="#3a2d20"/>
+        <g transform="translate(25,23)" stroke="#8b6239" stroke-width="1.6" fill="none">
           <ellipse cx="0" cy="-8" rx="11" ry="4.4"/>
           <path d="M -11 -8 L -11 8 A 11 4.4 0 0 0 11 8 L 11 -8"/>
           <path d="M -11 0 A 11 4.4 0 0 0 11 0" />
         </g>
-        <text x="14" y="58" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" fill="#e6edf3">Postgres/SB</text>
+        <text x="14" y="58" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" fill="#e9dcc8">Postgres/SB</text>
       </g>
     </g>
 
-    <!-- row 2 -->
     <g transform="translate(0,100)">
-      <!-- OpenAI -->
       <g filter="url(#cardShadow)">
-        <rect width="92" height="72" rx="10" fill="#11161d" stroke="#1f2630"/>
-        <path d="M25 11 L29 20 L38 23 L29 26 L25 35 L21 26 L12 23 L21 20 Z" fill="#9c87e0"/>
-        <text x="14" y="58" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" fill="#e6edf3">OpenAI</text>
+        <rect width="92" height="72" rx="10" fill="#1c150f" stroke="#3a2d20"/>
+        <path d="M25 11 L29 20 L38 23 L29 26 L25 35 L21 26 L12 23 L21 20 Z" fill="#e9d3ac"/>
+        <text x="14" y="58" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" fill="#e9dcc8">OpenAI</text>
       </g>
-      <!-- Stripe -->
       <g transform="translate(102,0)" filter="url(#cardShadow)">
-        <rect width="92" height="72" rx="10" fill="#11161d" stroke="#1f2630"/>
-        <rect x="14" y="13" width="22" height="22" rx="5" fill="#635BFF"/>
-        <text x="25" y="29" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="10.5" font-weight="800" fill="#ffffff">S</text>
-        <text x="14" y="58" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" fill="#e6edf3">Stripe</text>
+        <rect width="92" height="72" rx="10" fill="#1c150f" stroke="#3a2d20"/>
+        <rect x="14" y="13" width="22" height="22" rx="5" fill="#c7975f"/>
+        <text x="25" y="29" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="10.5" font-weight="800" fill="#1c150f">S</text>
+        <text x="14" y="58" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" fill="#e9dcc8">Stripe</text>
       </g>
-      <!-- Laravel/PHP -->
       <g transform="translate(204,0)" filter="url(#cardShadow)">
-        <rect width="92" height="72" rx="10" fill="#11161d" stroke="#1f2630"/>
-        <rect x="14" y="13" width="22" height="22" rx="5" fill="#FF2D20"/>
-        <text x="25" y="29" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="10.5" font-weight="800" fill="#ffffff">La</text>
-        <text x="14" y="58" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" fill="#e6edf3">Laravel/PHP</text>
+        <rect width="92" height="72" rx="10" fill="#1c150f" stroke="#3a2d20"/>
+        <rect x="14" y="13" width="22" height="22" rx="5" fill="#8b6239"/>
+        <text x="25" y="29" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="10.5" font-weight="800" fill="#f2e9dc">La</text>
+        <text x="14" y="58" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" fill="#e9dcc8">Laravel/PHP</text>
       </g>
-      <!-- Python -->
       <g transform="translate(306,0)" filter="url(#cardShadow)">
-        <rect width="92" height="72" rx="10" fill="#11161d" stroke="#1f2630"/>
-        <rect x="14" y="13" width="22" height="22" rx="5" fill="#3776AB"/>
-        <text x="25" y="29" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="10.5" font-weight="800" fill="#ffffff">Py</text>
-        <text x="14" y="58" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" fill="#e6edf3">Python</text>
+        <rect width="92" height="72" rx="10" fill="#1c150f" stroke="#3a2d20"/>
+        <rect x="14" y="13" width="22" height="22" rx="5" fill="#6e4a26"/>
+        <text x="25" y="29" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="10.5" font-weight="800" fill="#f2e9dc">Py</text>
+        <text x="14" y="58" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" fill="#e9dcc8">Python</text>
       </g>
-      <!-- Firebase -->
       <g transform="translate(408,0)" filter="url(#cardShadow)">
-        <rect width="92" height="72" rx="10" fill="#11161d" stroke="#1f2630"/>
-        <rect x="14" y="13" width="22" height="22" rx="5" fill="#FFCA28"/>
-        <text x="25" y="29" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="10.5" font-weight="800" fill="#1b1f24">Fb</text>
-        <text x="14" y="58" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" fill="#e6edf3">Firebase</text>
+        <rect width="92" height="72" rx="10" fill="#1c150f" stroke="#3a2d20"/>
+        <rect x="14" y="13" width="22" height="22" rx="5" fill="#d9a569"/>
+        <text x="25" y="29" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="10.5" font-weight="800" fill="#1c150f">Fb</text>
+        <text x="14" y="58" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" fill="#e9dcc8">Firebase</text>
       </g>
     </g>
   </g>
