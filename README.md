@@ -85,6 +85,9 @@
 
 <table>
 <tr>
+<td colspan="2"><img src="https://img.shields.io/badge/-AD7A45?style=flat-square" width="100%" height="4" /></td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 **Roley**
@@ -152,6 +155,9 @@ A cross-platform social travel app — trip planning and itinerary sharing, buil
 <a href="https://play.google.com/store/apps/details?id=com.backpackers.app"><img src="https://img.shields.io/badge/Google_Play-8B6239?style=flat-square&logo=googleplay&logoColor=white" /></a>
 
 </td>
+</tr>
+<tr>
+<td colspan="2"><img src="https://img.shields.io/badge/-754F27?style=flat-square" width="100%" height="4" /></td>
 </tr>
 </table>
 
