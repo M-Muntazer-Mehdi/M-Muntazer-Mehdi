@@ -88,7 +88,7 @@
 <td width="48%" valign="top">
 
 **Roley**
-<br/><br/>
+<br/>
 An AI-assisted business &amp; finance app — 19 screens, 44 serverless Cloud Functions, built solo across mobile, backend and a companion website. Includes a real shipped → broke-in-production → fixed → redesigned feature arc, not just a demo.
 
 <a href="https://www.roley.app/"><img src="https://img.shields.io/badge/Website-C7975F?style=flat-square&logo=googlechrome&logoColor=white" /></a>
@@ -96,11 +96,11 @@ An AI-assisted business &amp; finance app — 19 screens, 44 serverless Cloud Fu
 <a href="https://play.google.com/store/apps/details?id=com.roley"><img src="https://img.shields.io/badge/Google_Play-C7975F?style=flat-square&logo=googleplay&logoColor=white" /></a>
 
 </td>
-<td width="1%" align="center"><img src="https://img.shields.io/badge/-AD7A45?style=flat-square" width="4" height="170" /></td>
+<td width="1%" align="center"><img src="https://img.shields.io/badge/-AD7A45?style=flat-square" width="6" height="90" /></td>
 <td width="48%" valign="top">
 
 **MeetMyPro**
-<br/><br/>
+<br/>
 An on-demand services marketplace — separate customer and pro mobile apps, a booking/escrow backend, 47 database migrations, a CI pipeline, and e2e tests that run against a live database, not mocks.
 
 <img src="https://img.shields.io/badge/In_testing-2B2420?style=flat-square&labelColor=0D0906" />
@@ -114,17 +114,17 @@ An on-demand services marketplace — separate customer and pro mobile apps, a b
 <td width="48%" valign="top">
 
 **RWAI**
-<br/><br/>
+<br/>
 An AI-governance and compliance training platform — microlearning content with a personalization engine that adapts courses and pacing per learner.
 
 <a href="https://www.responsiblewithai.com/"><img src="https://img.shields.io/badge/Website-AD7A45?style=flat-square&logo=googlechrome&logoColor=white" /></a>
 
 </td>
-<td width="1%" align="center"><img src="https://img.shields.io/badge/-9C7A4A?style=flat-square" width="4" height="170" /></td>
+<td width="1%" align="center"><img src="https://img.shields.io/badge/-9C7A4A?style=flat-square" width="6" height="90" /></td>
 <td width="48%" valign="top">
 
 **GVRN**
-<br/><br/>
+<br/>
 An AI-governance platform for professional-services firms (surveyors, valuers) — a central register, compliance mapping, and automated document generation.
 
 <a href="https://vidos-framework.vercel.app/"><img src="https://img.shields.io/badge/Website-AD7A45?style=flat-square&logo=googlechrome&logoColor=white" /></a>
@@ -138,17 +138,17 @@ An AI-governance platform for professional-services firms (surveyors, valuers) �
 <td width="48%" valign="top">
 
 **PakRiceMarket**
-<br/><br/>
+<br/>
 A B2B rice-trading marketplace — a mobile app for buyers and sellers alongside a separate admin panel for managing listings, orders and vendors.
 
 <a href="https://play.google.com/store/apps/details?id=com.pakricemarket"><img src="https://img.shields.io/badge/Google_Play-8B6239?style=flat-square&logo=googleplay&logoColor=white" /></a>
 
 </td>
-<td width="1%" align="center"><img src="https://img.shields.io/badge/-754F27?style=flat-square" width="4" height="170" /></td>
+<td width="1%" align="center"><img src="https://img.shields.io/badge/-754F27?style=flat-square" width="6" height="90" /></td>
 <td width="48%" valign="top">
 
 **BackPack Buddies**
-<br/><br/>
+<br/>
 A cross-platform social travel app — trip planning and itinerary sharing, built with Flutter and Firebase.
 
 <a href="https://apps.apple.com/us/app/backpack-buddies/id6504427462"><img src="https://img.shields.io/badge/App_Store-8B6239?style=flat-square&logo=appstore&logoColor=white" /></a>
