@@ -101,14 +101,28 @@ An on-demand services marketplace — separate customer and pro mobile apps, a b
 <tr>
 <td width="50%" valign="top">
 
-### Yo.Works
-A swipe-based talent-matching platform for models, hostesses and agencies. Built as a real two-person team with a senior/junior review workflow — commits tagged for approval before merge, not just raw output.
+### RWAI
+An AI-governance and compliance training platform — microlearning content with a personalization engine that adapts courses and pacing per learner.
 
 </td>
 <td width="50%" valign="top">
 
-### QUIZiALL
-An AI quiz-generation engine — a multi-stage pipeline (coverage mapping → generation → verification → de-dup), external knowledge-source integrations, and a tiered LLM strategy to balance cost against quality.
+### GVRN
+An AI-governance platform for professional-services firms (surveyors, valuers) — a central register, compliance mapping, and automated document generation.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### PakRiceMarket
+A B2B rice-trading marketplace — a mobile app for buyers and sellers alongside a separate admin panel for managing listings, orders and vendors.
+
+</td>
+<td width="50%" valign="top">
+
+### BackPack Buddies
+A cross-platform social travel app — trip planning and itinerary sharing, built with Flutter and Firebase.
 
 </td>
 </tr>
