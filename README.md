@@ -17,7 +17,7 @@ I'm a full-stack software engineer who builds AI-governance, marketplace and mob
 </p>
 <p align="center">
   <a href="mailto:muntazer.mehdi.rizvi@gmail.com"><img src="https://img.shields.io/badge/EMAIL-muntazer.mehdi.rizvi%40gmail.com-8B6239?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D0906" /></a>
-  <a href="https://muntazer-portfolio.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-view%20site-9C7A4A?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D0906" /></a>
+  <a href="https://www.muntazermehdi.com/"><img src="https://img.shields.io/badge/PORTFOLIO-view%20site-9C7A4A?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0D0906" /></a>
 </p>
 
 <br/>
