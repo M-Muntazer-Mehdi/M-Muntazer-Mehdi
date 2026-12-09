@@ -166,12 +166,12 @@ A cross-platform social travel app — trip planning and itinerary sharing, buil
 
 <p align="center">
   <img title="streak" alt="streak" src="https://streak-stats.demolab.com/?user=M-Muntazer-Mehdi&background=140F0A&border=754F27&stroke=C7975F&ring=D9A569&fire=D9A569&currStreakNum=F2E9DC&sideNums=F2E9DC&currStreakLabel=D9A569&sideLabels=B8A68C&dates=B8A68C&hide_border=false" height="140" />
-  <img title="Top languages by commit" alt="top languages" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=M-Muntazer-Mehdi&theme=gruvbox" height="140" />
+  <img title="Top languages by commit" alt="top languages" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=M-Muntazer-Mehdi&bg_color=140F0A&title_color=C7975F&text_color=F2E9DC&icon_color=D9A569&border_color=754F27" height="140" />
 </p>
 
 <p align="center">
-  <img title="Profile summary" alt="profile summary" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=M-Muntazer-Mehdi&theme=gruvbox" height="140" />
-  <img title="Stats" alt="stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=M-Muntazer-Mehdi&theme=gruvbox" height="140" />
+  <img title="Profile summary" alt="profile summary" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=M-Muntazer-Mehdi&bg_color=140F0A&title_color=C7975F&text_color=F2E9DC&icon_color=D9A569&border_color=754F27" height="140" />
+  <img title="Stats" alt="stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=M-Muntazer-Mehdi&bg_color=140F0A&title_color=C7975F&text_color=F2E9DC&icon_color=D9A569&border_color=754F27" height="140" />
 </p>
 
 <p align="center">
