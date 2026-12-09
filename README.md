@@ -87,8 +87,8 @@
 <tr>
 <td width="50%" valign="top">
 
-### Roley
-<img src="https://img.shields.io/badge/AI_TOOLS-C7975F?style=flat-square&labelColor=2B2420" /><br/><br/>
+<img src="https://img.shields.io/badge/-C7975F?style=flat-square" width="10" height="16" /> **Roley**
+<br/><br/>
 An AI-assisted business &amp; finance app — 19 screens, 44 serverless Cloud Functions, built solo across mobile, backend and a companion website. Includes a real shipped → broke-in-production → fixed → redesigned feature arc, not just a demo.
 
 <a href="https://www.roley.app/"><img src="https://img.shields.io/badge/Website-C7975F?style=flat-square&logo=googlechrome&logoColor=white" /></a>
@@ -98,8 +98,8 @@ An AI-assisted business &amp; finance app — 19 screens, 44 serverless Cloud Fu
 </td>
 <td width="50%" valign="top">
 
-### MeetMyPro
-<img src="https://img.shields.io/badge/MARKETPLACE-AD7A45?style=flat-square&labelColor=2B2420" /><br/><br/>
+<img src="https://img.shields.io/badge/-AD7A45?style=flat-square" width="10" height="16" /> **MeetMyPro**
+<br/><br/>
 An on-demand services marketplace — separate customer and pro mobile apps, a booking/escrow backend, 47 database migrations, a CI pipeline, and e2e tests that run against a live database, not mocks.
 
 <img src="https://img.shields.io/badge/In_testing-2B2420?style=flat-square&labelColor=0D0906" />
@@ -109,8 +109,8 @@ An on-demand services marketplace — separate customer and pro mobile apps, a b
 <tr>
 <td width="50%" valign="top">
 
-### RWAI
-<img src="https://img.shields.io/badge/AI_GOVERNANCE-8B6239?style=flat-square&labelColor=2B2420" /><br/><br/>
+<img src="https://img.shields.io/badge/-8B6239?style=flat-square" width="10" height="16" /> **RWAI**
+<br/><br/>
 An AI-governance and compliance training platform — microlearning content with a personalization engine that adapts courses and pacing per learner.
 
 <a href="https://www.responsiblewithai.com/"><img src="https://img.shields.io/badge/Website-AD7A45?style=flat-square&logo=googlechrome&logoColor=white" /></a>
@@ -118,8 +118,8 @@ An AI-governance and compliance training platform — microlearning content with
 </td>
 <td width="50%" valign="top">
 
-### GVRN
-<img src="https://img.shields.io/badge/AI_GOVERNANCE-9C7A4A?style=flat-square&labelColor=2B2420" /><br/><br/>
+<img src="https://img.shields.io/badge/-9C7A4A?style=flat-square" width="10" height="16" /> **GVRN**
+<br/><br/>
 An AI-governance platform for professional-services firms (surveyors, valuers) — a central register, compliance mapping, and automated document generation.
 
 <a href="https://vidos-framework.vercel.app/"><img src="https://img.shields.io/badge/Website-AD7A45?style=flat-square&logo=googlechrome&logoColor=white" /></a>
@@ -129,8 +129,8 @@ An AI-governance platform for professional-services firms (surveyors, valuers) �
 <tr>
 <td width="50%" valign="top">
 
-### PakRiceMarket
-<img src="https://img.shields.io/badge/MARKETPLACE-754F27?style=flat-square&labelColor=2B2420" /><br/><br/>
+<img src="https://img.shields.io/badge/-754F27?style=flat-square" width="10" height="16" /> **PakRiceMarket**
+<br/><br/>
 A B2B rice-trading marketplace — a mobile app for buyers and sellers alongside a separate admin panel for managing listings, orders and vendors.
 
 <a href="https://play.google.com/store/apps/details?id=com.pakricemarket"><img src="https://img.shields.io/badge/Google_Play-8B6239?style=flat-square&logo=googleplay&logoColor=white" /></a>
@@ -138,8 +138,8 @@ A B2B rice-trading marketplace — a mobile app for buyers and sellers alongside
 </td>
 <td width="50%" valign="top">
 
-### BackPack Buddies
-<img src="https://img.shields.io/badge/TRAVEL-6E4A26?style=flat-square&labelColor=2B2420" /><br/><br/>
+<img src="https://img.shields.io/badge/-6E4A26?style=flat-square" width="10" height="16" /> **BackPack Buddies**
+<br/><br/>
 A cross-platform social travel app — trip planning and itinerary sharing, built with Flutter and Firebase.
 
 <a href="https://apps.apple.com/us/app/backpack-buddies/id6504427462"><img src="https://img.shields.io/badge/App_Store-8B6239?style=flat-square&logo=appstore&logoColor=white" /></a>
