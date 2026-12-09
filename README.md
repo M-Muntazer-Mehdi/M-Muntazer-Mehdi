@@ -20,7 +20,7 @@
 &nbsp;
 <a href="mailto:muntazer.mehdi.rizvi@gmail.com"><img src="https://img.shields.io/badge/Email-8B6239?style=flat-square&logo=gmail&logoColor=white" /></a>
 <a href="https://www.muntazermehdi.com/"><img src="https://img.shields.io/badge/Portfolio-9C7A4A?style=flat-square&logo=googlechrome&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/muntazer-mehdi-721418291/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/muntazer-mehdi-721418291/"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="28" /></a>
 <a href="https://instagram.com/triple_m.r"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" /></a>
 </p>
 
@@ -33,15 +33,15 @@
 <img src="https://img.shields.io/badge/TypeScript-C7975F?style=for-the-badge&logo=typescript&logoColor=white" />
 <img src="https://img.shields.io/badge/Python-C7975F?style=for-the-badge&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/PHP-C7975F?style=for-the-badge&logo=php&logoColor=white" />
-<img src="https://img.shields.io/badge/Java-C7975F?style=for-the-badge&logo=java&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=java&theme=dark" height="36" alt="Java" />
 <img src="https://img.shields.io/badge/C-C7975F?style=for-the-badge&logo=c&logoColor=white" />
 <img src="https://img.shields.io/badge/C%2B%2B-C7975F?style=for-the-badge&logo=cplusplus&logoColor=white" />
-<img src="https://img.shields.io/badge/C%23-C7975F?style=for-the-badge&logo=csharp&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=cs&theme=dark" height="36" alt="C#" />
 <img src="https://img.shields.io/badge/Dart-C7975F?style=for-the-badge&logo=dart&logoColor=white" />
 <img src="https://img.shields.io/badge/R-C7975F?style=for-the-badge&logo=r&logoColor=white" />
 <img src="https://img.shields.io/badge/Haskell-C7975F?style=for-the-badge&logo=haskell&logoColor=white" />
 <img src="https://img.shields.io/badge/HTML5-AD7A45?style=for-the-badge&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-AD7A45?style=for-the-badge&logo=css3&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=css&theme=dark" height="36" alt="CSS3" />
 <img src="https://img.shields.io/badge/React-AD7A45?style=for-the-badge&logo=react&logoColor=white" />
 <img src="https://img.shields.io/badge/Next.js-AD7A45?style=for-the-badge&logo=nextdotjs&logoColor=white" />
 <img src="https://img.shields.io/badge/Bootstrap-AD7A45?style=for-the-badge&logo=bootstrap&logoColor=white" />
@@ -61,7 +61,7 @@
 <img src="https://img.shields.io/badge/SQLite-9C7A4A?style=for-the-badge&logo=sqlite&logoColor=white" />
 <img src="https://img.shields.io/badge/Firebase-9C7A4A?style=for-the-badge&logo=firebase&logoColor=white" />
 <img src="https://img.shields.io/badge/Supabase-9C7A4A?style=for-the-badge&logo=supabase&logoColor=white" />
-<img src="https://img.shields.io/badge/AWS-754F27?style=for-the-badge&logo=amazonaws&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=aws&theme=dark" height="36" alt="AWS" />
 <img src="https://img.shields.io/badge/Docker-754F27?style=for-the-badge&logo=docker&logoColor=white" />
 <img src="https://img.shields.io/badge/Git-754F27?style=for-the-badge&logo=git&logoColor=white" />
 <img src="https://img.shields.io/badge/GitHub-754F27?style=for-the-badge&logo=github&logoColor=white" />
@@ -70,12 +70,12 @@
 <img src="https://img.shields.io/badge/Bash-754F27?style=for-the-badge&logo=gnubash&logoColor=white" />
 <img src="https://img.shields.io/badge/npm-754F27?style=for-the-badge&logo=npm&logoColor=white" />
 <img src="https://img.shields.io/badge/Figma-5A3D22?style=for-the-badge&logo=figma&logoColor=white" />
-<img src="https://img.shields.io/badge/Adobe_XD-5A3D22?style=for-the-badge&logo=adobexd&logoColor=white" />
-<img src="https://img.shields.io/badge/Photoshop-5A3D22?style=for-the-badge&logo=adobephotoshop&logoColor=white" />
-<img src="https://img.shields.io/badge/VS_Code-4A3D30?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=xd&theme=dark" height="36" alt="Adobe XD" />
+<img src="https://skillicons.dev/icons?i=ps&theme=dark" height="36" alt="Photoshop" />
+<img src="https://skillicons.dev/icons?i=vscode&theme=dark" height="36" alt="VS Code" />
 <img src="https://img.shields.io/badge/Postman-4A3D30?style=for-the-badge&logo=postman&logoColor=white" />
 <img src="https://img.shields.io/badge/Eclipse-4A3D30?style=for-the-badge&logo=eclipseide&logoColor=white" />
-<img src="https://img.shields.io/badge/MATLAB-4A3D30?style=for-the-badge&logo=mathworks&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=matlab&theme=dark" height="36" alt="MATLAB" />
 <img src="https://img.shields.io/badge/Notion-4A3D30?style=for-the-badge&logo=notion&logoColor=white" />
 </p>
 
