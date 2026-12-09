@@ -23,12 +23,29 @@
     <filter id="cardShadow" x="-30%" y="-30%" width="160%" height="160%">
       <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#000000" flood-opacity="0.35"/>
     </filter>
+    <filter id="cubeShadow" x="-60%" y="-60%" width="220%" height="220%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
   </defs>
 
   <rect width="1200" height="320" fill="url(#bg)"/>
   <rect width="1200" height="320" fill="url(#grid)"/>
   <rect width="1200" height="320" fill="url(#meshA)"/>
   <rect width="1200" height="320" fill="url(#meshB)"/>
+
+  <!-- ambient background isometric cube cluster (depth texture) -->
+  <g opacity="0.16">
+    <g transform="translate(1040,70) scale(2.1)">
+      <path d="M 0,-14 L 24,0 L 0,14 L -24,0 Z" fill="#60a5fa"/>
+      <path d="M -24,0 L 0,14 L 0,46 L -24,32 Z" fill="#3b82f6"/>
+      <path d="M 24,0 L 0,14 L 0,46 L 24,32 Z" fill="#1d4ed8"/>
+    </g>
+    <g transform="translate(975,135) scale(1.6)">
+      <path d="M 0,-14 L 24,0 L 0,14 L -24,0 Z" fill="#34d399"/>
+      <path d="M -24,0 L 0,14 L 0,46 L -24,32 Z" fill="#10b981"/>
+      <path d="M 24,0 L 0,14 L 0,46 L 24,32 Z" fill="#047857"/>
+    </g>
+  </g>
 
   <line x1="596" y1="40" x2="596" y2="280" stroke="#30363d" stroke-width="1" stroke-opacity="0.6"/>
 
@@ -71,7 +88,16 @@
   <g transform="translate(632,40)">
     <text x="0" y="0" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" letter-spacing="2" fill="#6e7681">CORE STACK — TOP 10</text>
 
-    <!-- row 1 -->
+    <!-- floating 3D cube accent, foreground -->
+    <g filter="url(#cubeShadow)">
+      <g transform="translate(470,-18)">
+        <path d="M 0,-13 L 22,0 L 0,13 L -22,0 Z" fill="#a78bfa"/>
+        <path d="M -22,0 L 0,13 L 0,42 L -22,29 Z" fill="#8b5cf6"/>
+        <path d="M 22,0 L 0,13 L 0,42 L 22,29 Z" fill="#6d28d9"/>
+        <animateTransform attributeName="transform" type="translate" values="470,-18; 470,-24; 470,-18" dur="3.4s" repeatCount="indefinite" additive="sum"/>
+      </g>
+    </g>
+
     <g transform="translate(0,18)">
       <!-- TypeScript -->
       <g filter="url(#cardShadow)">
