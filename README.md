@@ -85,10 +85,7 @@
 
 <table>
 <tr>
-<td colspan="2"><img src="https://img.shields.io/badge/-AD7A45?style=flat-square" width="100%" height="4" /></td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="48%" valign="top">
 
 **Roley**
 <br/><br/>
@@ -99,7 +96,8 @@ An AI-assisted business &amp; finance app — 19 screens, 44 serverless Cloud Fu
 <a href="https://play.google.com/store/apps/details?id=com.roley"><img src="https://img.shields.io/badge/Google_Play-C7975F?style=flat-square&logo=googleplay&logoColor=white" /></a>
 
 </td>
-<td width="50%" valign="top">
+<td width="1%" align="center"><img src="https://img.shields.io/badge/-AD7A45?style=flat-square" width="4" height="170" /></td>
+<td width="48%" valign="top">
 
 **MeetMyPro**
 <br/><br/>
@@ -110,10 +108,10 @@ An on-demand services marketplace — separate customer and pro mobile apps, a b
 </td>
 </tr>
 <tr>
-<td colspan="2"><img src="https://img.shields.io/badge/-C7975F?style=flat-square" width="100%" height="4" /></td>
+<td colspan="3"><img src="https://img.shields.io/badge/-C7975F?style=flat-square" width="100%" height="4" /></td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="48%" valign="top">
 
 **RWAI**
 <br/><br/>
@@ -122,7 +120,8 @@ An AI-governance and compliance training platform — microlearning content with
 <a href="https://www.responsiblewithai.com/"><img src="https://img.shields.io/badge/Website-AD7A45?style=flat-square&logo=googlechrome&logoColor=white" /></a>
 
 </td>
-<td width="50%" valign="top">
+<td width="1%" align="center"><img src="https://img.shields.io/badge/-9C7A4A?style=flat-square" width="4" height="170" /></td>
+<td width="48%" valign="top">
 
 **GVRN**
 <br/><br/>
@@ -133,10 +132,10 @@ An AI-governance platform for professional-services firms (surveyors, valuers) �
 </td>
 </tr>
 <tr>
-<td colspan="2"><img src="https://img.shields.io/badge/-9C7A4A?style=flat-square" width="100%" height="4" /></td>
+<td colspan="3"><img src="https://img.shields.io/badge/-9C7A4A?style=flat-square" width="100%" height="4" /></td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="48%" valign="top">
 
 **PakRiceMarket**
 <br/><br/>
@@ -145,7 +144,8 @@ A B2B rice-trading marketplace — a mobile app for buyers and sellers alongside
 <a href="https://play.google.com/store/apps/details?id=com.pakricemarket"><img src="https://img.shields.io/badge/Google_Play-8B6239?style=flat-square&logo=googleplay&logoColor=white" /></a>
 
 </td>
-<td width="50%" valign="top">
+<td width="1%" align="center"><img src="https://img.shields.io/badge/-754F27?style=flat-square" width="4" height="170" /></td>
+<td width="48%" valign="top">
 
 **BackPack Buddies**
 <br/><br/>
@@ -155,9 +155,6 @@ A cross-platform social travel app — trip planning and itinerary sharing, buil
 <a href="https://play.google.com/store/apps/details?id=com.backpackers.app"><img src="https://img.shields.io/badge/Google_Play-8B6239?style=flat-square&logo=googleplay&logoColor=white" /></a>
 
 </td>
-</tr>
-<tr>
-<td colspan="2"><img src="https://img.shields.io/badge/-754F27?style=flat-square" width="100%" height="4" /></td>
 </tr>
 </table>
 
