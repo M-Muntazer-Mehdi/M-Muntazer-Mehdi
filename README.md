@@ -165,16 +165,13 @@ A cross-platform social travel app — trip planning and itinerary sharing, buil
 ## GitHub activity
 
 <p align="center">
-  <img title="stats" alt="streak" src="https://streak-stats.demolab.com/?user=M-Muntazer-Mehdi&theme=tokyonight&hide_border=true" />
+  <img title="streak" alt="streak" src="https://streak-stats.demolab.com/?user=M-Muntazer-Mehdi&background=140F0A&border=754F27&stroke=C7975F&ring=D9A569&fire=D9A569&currStreakNum=F2E9DC&sideNums=F2E9DC&currStreakLabel=D9A569&sideLabels=B8A68C&dates=B8A68C&hide_border=false" width="48%" />
+  <img title="Top languages by commit" alt="top languages" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=M-Muntazer-Mehdi&theme=gruvbox" width="48%" />
 </p>
 
 <p align="center">
-  <img title="Profile summary" alt="profile summary" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=M-Muntazer-Mehdi&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img title="Stats" alt="stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=M-Muntazer-Mehdi&theme=tokyonight" width="48%" />
-  <img title="Top languages by commit" alt="top languages" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=M-Muntazer-Mehdi&theme=tokyonight" width="48%" />
+  <img title="Profile summary" alt="profile summary" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=M-Muntazer-Mehdi&theme=gruvbox" width="48%" />
+  <img title="Stats" alt="stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=M-Muntazer-Mehdi&theme=gruvbox" width="48%" />
 </p>
 
 <p align="center">
