@@ -5,28 +5,17 @@
 
 </div>
 
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=m-muntazer-mehdi&label=Profile%20views&color=C7975F&style=for-the-badge" alt="m-muntazer-mehdi" /> </p>
-
 <p align="center">
 I'm a full-stack software engineer who builds AI-governance, marketplace and mobile platforms end-to-end — from the data model to the UI. Currently deepening AI-integration patterns and systems architecture.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/FOCUS-AI%20systems%20%26%20platforms-2B2420?style=for-the-badge&logoColor=white&labelColor=0D0906" />
-  <img src="https://img.shields.io/badge/STATUS-Currently%20shipping-C7975F?style=for-the-badge&logoColor=white&labelColor=0D0906" />
-</p>
-<p align="center">
-  <a href="mailto:muntazer.mehdi.rizvi@gmail.com"><img src="https://img.shields.io/badge/EMAIL-muntazer.mehdi.rizvi%40gmail.com-8B6239?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D0906" /></a>
-  <a href="https://www.muntazermehdi.com/"><img src="https://img.shields.io/badge/PORTFOLIO-view%20site-9C7A4A?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0D0906" /></a>
-</p>
-
-<br/>
-
-## Connect with me
-
-<p align="center">
-<a href="https://www.linkedin.com/in/muntazer-mehdi-721418291/"><img src="https://img.shields.io/badge/LinkedIn-C7975F?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D0906" /></a>
-<a href="https://instagram.com/triple_m.r"><img src="https://img.shields.io/badge/Instagram-8B6239?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0D0906" /></a>
+<img src="https://komarev.com/ghpvc/?username=m-muntazer-mehdi&label=Profile+views&color=C7975F&style=flat-square" alt="Profile views" />
+&nbsp;
+<a href="mailto:muntazer.mehdi.rizvi@gmail.com"><img src="https://img.shields.io/badge/Email-8B6239?style=flat-square&logo=gmail&logoColor=white" /></a>
+<a href="https://www.muntazermehdi.com/"><img src="https://img.shields.io/badge/Portfolio-9C7A4A?style=flat-square&logo=googlechrome&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/muntazer-mehdi-721418291/"><img src="https://img.shields.io/badge/LinkedIn-C7975F?style=flat-square&logo=linkedin&logoColor=white" /></a>
+<a href="https://instagram.com/triple_m.r"><img src="https://img.shields.io/badge/Instagram-754F27?style=flat-square&logo=instagram&logoColor=white" /></a>
 </p>
 
 <br/>
