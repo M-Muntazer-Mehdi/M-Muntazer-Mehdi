@@ -22,10 +22,14 @@
 <td width="36%" valign="middle">
 
 <p align="center">
+<img src="https://raw.githubusercontent.com/M-Muntazer-Mehdi/M-Muntazer-Mehdi/main/assets/info-accent.svg" width="110" alt="" />
+</p>
+
+<p align="center">
 <img src="https://komarev.com/ghpvc/?username=m-muntazer-mehdi&label=Profile+views&color=C7975F&style=flat-square" alt="Profile views" />
 </p>
 
-<p align="center"><sub><b>CONNECT</b></sub></p>
+<p align="center"><img src="https://img.shields.io/badge/CONNECT-C7975F?style=flat-square&labelColor=2B2420" /></p>
 
 <table align="center">
 <tr>
@@ -40,7 +44,7 @@
 
 <p align="center"><img src="https://img.shields.io/badge/-754F27?style=flat-square" width="90%" height="3" /></p>
 
-<p align="center"><sub><b>NOW</b></sub></p>
+<p align="center"><img src="https://img.shields.io/badge/NOW-C7975F?style=flat-square&labelColor=2B2420" /></p>
 
 <p align="center">
 <img src="https://img.shields.io/badge/AI_integration_patterns-8B6239?style=flat-square" /><br/>

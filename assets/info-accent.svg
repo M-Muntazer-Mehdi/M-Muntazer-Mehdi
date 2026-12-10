@@ -1,0 +1,24 @@
+<svg width="140" height="90" viewBox="0 0 140 90" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="accentShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- ground shadow -->
+  <ellipse cx="70" cy="76" rx="38" ry="7" fill="#000000" opacity="0.25"/>
+
+  <!-- cube 1 (back, small) -->
+  <g transform="translate(14,18)" filter="url(#accentShadow)">
+    <path d="M18 0 L36 10 L18 20 L0 10 Z" fill="#C7975F"/>
+    <path d="M0 10 L18 20 L18 40 L0 30 Z" fill="#8B6239"/>
+    <path d="M36 10 L18 20 L18 40 L36 30 Z" fill="#754F27"/>
+  </g>
+
+  <!-- cube 2 (front, larger, overlapping) -->
+  <g transform="translate(58,6)" filter="url(#accentShadow)">
+    <path d="M26 0 L52 14 L26 28 L0 14 Z" fill="#F2E9DC"/>
+    <path d="M0 14 L26 28 L26 56 L0 42 Z" fill="#D9A569"/>
+    <path d="M52 14 L26 28 L26 56 L52 42 Z" fill="#9C7A4A"/>
+  </g>
+</svg>
