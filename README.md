@@ -79,7 +79,7 @@
 <img src="https://img.shields.io/badge/GitHub-754F27?style=flat-square&logo=github&logoColor=white" />
 <img src="https://img.shields.io/badge/GitLab-754F27?style=flat-square&logo=gitlab&logoColor=white" />
 <img src="https://img.shields.io/badge/Jenkins-754F27?style=flat-square&logo=jenkins&logoColor=white" />
-<img src="https://img.shields.io/badge/Bash-754F27?style=flat-square&logo=gnubash&logoColor=white" />
+<img src="https://img.shields.io/badge/Notion-4A3D30?style=flat-square&logo=notion&logoColor=white" />
 <img src="https://skillicons.dev/icons?i=matlab&theme=dark" height="28" alt="MATLAB" />
 </p>
 
@@ -97,7 +97,7 @@
 <img src="https://skillicons.dev/icons?i=aws&theme=dark" height="28" alt="AWS" />
 <img src="https://skillicons.dev/icons?i=vscode&theme=dark" height="28" alt="VS Code" />
 <img src="https://img.shields.io/badge/.NET-8B6239?style=flat-square&logo=dotnet&logoColor=white" />
-<img src="https://img.shields.io/badge/Notion-4A3D30?style=flat-square&logo=notion&logoColor=white" />
+<img src="https://img.shields.io/badge/Bash-754F27?style=flat-square&logo=gnubash&logoColor=white" />
 <img src="https://img.shields.io/badge/npm-754F27?style=flat-square&logo=npm&logoColor=white" />
 <img src="https://img.shields.io/badge/Figma-5A3D22?style=flat-square&logo=figma&logoColor=white" />
 <img src="https://img.shields.io/badge/Docker-754F27?style=flat-square&logo=docker&logoColor=white" />
