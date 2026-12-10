@@ -9,9 +9,12 @@
       <stop offset="50%" stop-color="#c7975f"/>
       <stop offset="100%" stop-color="#6e4a26"/>
     </linearGradient>
+    <clipPath id="cardClip">
+      <rect width="900" height="56" rx="10"/>
+    </clipPath>
   </defs>
   <rect width="900" height="56" rx="10" fill="url(#bg)"/>
   <rect x="0.75" y="0.75" width="898.5" height="54.5" rx="9.5" fill="none" stroke="#3a2d20" stroke-width="1.5"/>
-  <rect x="0" y="52" width="900" height="3" rx="1.5" fill="url(#accentLine)"/>
+  <rect x="0" y="52" width="900" height="4" fill="url(#accentLine)" clip-path="url(#cardClip)"/>
   <text x="450" y="35" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#d9a569">Selected work</text>
 </svg>
