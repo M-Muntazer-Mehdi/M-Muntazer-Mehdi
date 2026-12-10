@@ -46,27 +46,27 @@
   </g>
 
   <!-- floating 3D cube cluster -->
-  <g transform="translate(150,219)">
+  <g transform="translate(150,231)">
     <ellipse cx="0" cy="56" rx="78" ry="14" fill="#000000" opacity="0.4" filter="url(#softBlur)"/>
   </g>
 
   <g filter="url(#cubeShadow)">
-    <g transform="translate(108,206)">
-      <animateTransform attributeName="transform" type="translate" values="108,206; 108,198; 108,206" dur="3.6s" repeatCount="indefinite"/>
+    <g transform="translate(108,218)">
+      <animateTransform attributeName="transform" type="translate" values="108,218; 108,210; 108,218" dur="3.6s" repeatCount="indefinite"/>
       <path d="M 0,-34 L 30,-17 L 0,0 L -30,-17 Z" fill="#efdebb"/>
       <path d="M -30,-17 L 0,0 L 0,34 L -30,17 Z" fill="#cdab79"/>
       <path d="M 30,-17 L 0,0 L 0,34 L 30,17 Z" fill="#9c7a4a"/>
       <path d="M 0,-34 L 30,-17 L 0,0 L -30,-17 Z" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="1"/>
     </g>
-    <g transform="translate(176,176)">
-      <animateTransform attributeName="transform" type="translate" values="176,176; 176,168; 176,176" dur="4.1s" repeatCount="indefinite"/>
+    <g transform="translate(176,188)">
+      <animateTransform attributeName="transform" type="translate" values="176,188; 176,180; 176,188" dur="4.1s" repeatCount="indefinite"/>
       <path d="M 0,-34 L 30,-17 L 0,0 L -30,-17 Z" fill="#d7ab6f"/>
       <path d="M -30,-17 L 0,0 L 0,34 L -30,17 Z" fill="#ad7a45"/>
       <path d="M 30,-17 L 0,0 L 0,34 L 30,17 Z" fill="#754f27"/>
       <path d="M 0,-34 L 30,-17 L 0,0 L -30,-17 Z" fill="none" stroke="#ffffff" stroke-opacity="0.3" stroke-width="1"/>
     </g>
-    <g transform="translate(150,244)">
-      <animateTransform attributeName="transform" type="translate" values="150,244; 150,236; 150,244" dur="3.1s" repeatCount="indefinite"/>
+    <g transform="translate(150,256)">
+      <animateTransform attributeName="transform" type="translate" values="150,256; 150,248; 150,256" dur="3.1s" repeatCount="indefinite"/>
       <path d="M 0,-34 L 30,-17 L 0,0 L -30,-17 Z" fill="#524539"/>
       <path d="M -30,-17 L 0,0 L 0,34 L -30,17 Z" fill="#2e2620"/>
       <path d="M 30,-17 L 0,0 L 0,34 L 30,17 Z" fill="#161210"/>
