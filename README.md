@@ -43,13 +43,16 @@
 
 <br/>
 
-<p align="center">
-<img src="https://raw.githubusercontent.com/M-Muntazer-Mehdi/M-Muntazer-Mehdi/main/assets/skills.svg" width="80%" alt="Skill depth" />
-</p>
+<table>
+<tr>
+<td width="38%" valign="top" align="center">
 
-<br/>
+<img src="https://raw.githubusercontent.com/M-Muntazer-Mehdi/M-Muntazer-Mehdi/main/assets/skills.svg" width="100%" alt="Skill depth" />
 
-## Languages &amp; Tools
+</td>
+<td width="62%" valign="top">
+
+### Languages &amp; Tools
 
 <p align="center">
 <img src="https://img.shields.io/badge/JavaScript-C7975F?style=for-the-badge&logo=javascript&logoColor=white" />
@@ -101,6 +104,10 @@
 <img src="https://skillicons.dev/icons?i=matlab&theme=dark" height="36" alt="MATLAB" />
 <img src="https://img.shields.io/badge/Notion-4A3D30?style=for-the-badge&logo=notion&logoColor=white" />
 </p>
+
+</td>
+</tr>
+</table>
 
 <br/>
 
