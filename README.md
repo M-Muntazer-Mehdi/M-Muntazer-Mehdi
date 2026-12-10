@@ -41,7 +41,7 @@
 </tr>
 </table>
 
-## Languages &amp; Tools
+### Languages &amp; Tools
 
 <table>
 <tr>
