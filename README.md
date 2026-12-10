@@ -47,7 +47,7 @@
 <tr>
 <td width="45%" valign="top">
 
-### Languages &amp; Tools
+**Languages &amp; Tools**
 
 <p align="center">
 <img src="https://img.shields.io/badge/JavaScript-C7975F?style=flat-square&logo=javascript&logoColor=white" />
