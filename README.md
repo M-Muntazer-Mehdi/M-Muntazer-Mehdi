@@ -191,7 +191,9 @@ A cross-platform social travel app — trip planning and itinerary sharing, buil
 
 <br/>
 
-## GitHub activity
+<p align="center">
+<img src="https://raw.githubusercontent.com/M-Muntazer-Mehdi/M-Muntazer-Mehdi/main/assets/header-github-activity.svg" width="100%" alt="GitHub activity" />
+</p>
 
 <p align="center">
   <img title="streak" alt="streak" src="https://streak-stats.demolab.com/?user=M-Muntazer-Mehdi&background=140F0A&border=754F27&stroke=C7975F&ring=D9A569&fire=D9A569&currStreakNum=F2E9DC&sideNums=F2E9DC&currStreakLabel=D9A569&sideLabels=B8A68C&dates=B8A68C&hide_border=false" height="140" />
