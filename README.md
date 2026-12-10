@@ -74,10 +74,6 @@
 <img src="https://img.shields.io/badge/Flutter-6E4A26?style=flat-square&logo=flutter&logoColor=white" />
 <img src="https://img.shields.io/badge/Android_Studio-6E4A26?style=flat-square&logo=androidstudio&logoColor=white" />
 <img src="https://img.shields.io/badge/PostgreSQL-9C7A4A?style=flat-square&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/MongoDB-9C7A4A?style=flat-square&logo=mongodb&logoColor=white" />
-<img src="https://img.shields.io/badge/MySQL-9C7A4A?style=flat-square&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/SQLite-9C7A4A?style=flat-square&logo=sqlite&logoColor=white" />
-<img src="https://img.shields.io/badge/Firebase-9C7A4A?style=flat-square&logo=firebase&logoColor=white" />
 <img src="https://img.shields.io/badge/Supabase-9C7A4A?style=flat-square&logo=supabase&logoColor=white" />
 <img src="https://skillicons.dev/icons?i=aws&theme=dark" height="28" alt="AWS" />
 <img src="https://img.shields.io/badge/Docker-754F27?style=flat-square&logo=docker&logoColor=white" />
@@ -101,6 +97,13 @@
 <td width="55%" valign="top" align="center">
 
 <img src="https://raw.githubusercontent.com/M-Muntazer-Mehdi/M-Muntazer-Mehdi/main/assets/skills.svg" width="100%" alt="Skill depth" />
+
+<p align="center">
+<img src="https://img.shields.io/badge/MongoDB-9C7A4A?style=flat-square&logo=mongodb&logoColor=white" />
+<img src="https://img.shields.io/badge/MySQL-9C7A4A?style=flat-square&logo=mysql&logoColor=white" />
+<img src="https://img.shields.io/badge/SQLite-9C7A4A?style=flat-square&logo=sqlite&logoColor=white" />
+<img src="https://img.shields.io/badge/Firebase-9C7A4A?style=flat-square&logo=firebase&logoColor=white" />
+</p>
 
 </td>
 </tr>
