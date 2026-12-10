@@ -45,64 +45,64 @@
 
 <table>
 <tr>
-<td width="38%" valign="top" align="center">
+<td width="48%" valign="top" align="center">
 
 <img src="https://raw.githubusercontent.com/M-Muntazer-Mehdi/M-Muntazer-Mehdi/main/assets/skills.svg" width="100%" alt="Skill depth" />
 
 </td>
-<td width="62%" valign="top">
+<td width="52%" valign="top">
 
 ### Languages &amp; Tools
 
 <p align="center">
-<img src="https://img.shields.io/badge/JavaScript-C7975F?style=for-the-badge&logo=javascript&logoColor=white" />
-<img src="https://img.shields.io/badge/TypeScript-C7975F?style=for-the-badge&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/Python-C7975F?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/PHP-C7975F?style=for-the-badge&logo=php&logoColor=white" />
-<img src="https://skillicons.dev/icons?i=java&theme=dark" height="36" alt="Java" />
-<img src="https://img.shields.io/badge/C-C7975F?style=for-the-badge&logo=c&logoColor=white" />
-<img src="https://img.shields.io/badge/C%2B%2B-C7975F?style=for-the-badge&logo=cplusplus&logoColor=white" />
-<img src="https://skillicons.dev/icons?i=cs&theme=dark" height="36" alt="C#" />
-<img src="https://img.shields.io/badge/Dart-C7975F?style=for-the-badge&logo=dart&logoColor=white" />
-<img src="https://img.shields.io/badge/R-C7975F?style=for-the-badge&logo=r&logoColor=white" />
-<img src="https://img.shields.io/badge/Haskell-C7975F?style=for-the-badge&logo=haskell&logoColor=white" />
-<img src="https://img.shields.io/badge/HTML5-AD7A45?style=for-the-badge&logo=html5&logoColor=white" />
-<img src="https://skillicons.dev/icons?i=css&theme=dark" height="36" alt="CSS3" />
-<img src="https://img.shields.io/badge/React-AD7A45?style=for-the-badge&logo=react&logoColor=white" />
-<img src="https://img.shields.io/badge/Next.js-AD7A45?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Bootstrap-AD7A45?style=for-the-badge&logo=bootstrap&logoColor=white" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-AD7A45?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-<img src="https://img.shields.io/badge/Styled_Components-AD7A45?style=for-the-badge&logo=styledcomponents&logoColor=white" />
-<img src="https://img.shields.io/badge/Material_UI-AD7A45?style=for-the-badge&logo=mui&logoColor=white" />
-<img src="https://img.shields.io/badge/Node.js-8B6239?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Express-8B6239?style=for-the-badge&logo=express&logoColor=white" />
-<img src="https://img.shields.io/badge/NestJS-8B6239?style=for-the-badge&logo=nestjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Laravel-8B6239?style=for-the-badge&logo=laravel&logoColor=white" />
-<img src="https://img.shields.io/badge/.NET-8B6239?style=for-the-badge&logo=dotnet&logoColor=white" />
-<img src="https://img.shields.io/badge/Flutter-6E4A26?style=for-the-badge&logo=flutter&logoColor=white" />
-<img src="https://img.shields.io/badge/Android_Studio-6E4A26?style=for-the-badge&logo=androidstudio&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-9C7A4A?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/MongoDB-9C7A4A?style=for-the-badge&logo=mongodb&logoColor=white" />
-<img src="https://img.shields.io/badge/MySQL-9C7A4A?style=for-the-badge&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/SQLite-9C7A4A?style=for-the-badge&logo=sqlite&logoColor=white" />
-<img src="https://img.shields.io/badge/Firebase-9C7A4A?style=for-the-badge&logo=firebase&logoColor=white" />
-<img src="https://img.shields.io/badge/Supabase-9C7A4A?style=for-the-badge&logo=supabase&logoColor=white" />
-<img src="https://skillicons.dev/icons?i=aws&theme=dark" height="36" alt="AWS" />
-<img src="https://img.shields.io/badge/Docker-754F27?style=for-the-badge&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-754F27?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-754F27?style=for-the-badge&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/GitLab-754F27?style=for-the-badge&logo=gitlab&logoColor=white" />
-<img src="https://img.shields.io/badge/Jenkins-754F27?style=for-the-badge&logo=jenkins&logoColor=white" />
-<img src="https://img.shields.io/badge/Bash-754F27?style=for-the-badge&logo=gnubash&logoColor=white" />
-<img src="https://img.shields.io/badge/npm-754F27?style=for-the-badge&logo=npm&logoColor=white" />
-<img src="https://img.shields.io/badge/Figma-5A3D22?style=for-the-badge&logo=figma&logoColor=white" />
-<img src="https://skillicons.dev/icons?i=xd&theme=dark" height="36" alt="Adobe XD" />
-<img src="https://skillicons.dev/icons?i=ps&theme=dark" height="36" alt="Photoshop" />
-<img src="https://skillicons.dev/icons?i=vscode&theme=dark" height="36" alt="VS Code" />
-<img src="https://img.shields.io/badge/Postman-4A3D30?style=for-the-badge&logo=postman&logoColor=white" />
-<img src="https://img.shields.io/badge/Eclipse-4A3D30?style=for-the-badge&logo=eclipseide&logoColor=white" />
-<img src="https://skillicons.dev/icons?i=matlab&theme=dark" height="36" alt="MATLAB" />
-<img src="https://img.shields.io/badge/Notion-4A3D30?style=for-the-badge&logo=notion&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-C7975F?style=flat-square&logo=javascript&logoColor=white" />
+<img src="https://img.shields.io/badge/TypeScript-C7975F?style=flat-square&logo=typescript&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-C7975F?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/PHP-C7975F?style=flat-square&logo=php&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=java&theme=dark" height="28" alt="Java" />
+<img src="https://img.shields.io/badge/C-C7975F?style=flat-square&logo=c&logoColor=white" />
+<img src="https://img.shields.io/badge/C%2B%2B-C7975F?style=flat-square&logo=cplusplus&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=cs&theme=dark" height="28" alt="C#" />
+<img src="https://img.shields.io/badge/Dart-C7975F?style=flat-square&logo=dart&logoColor=white" />
+<img src="https://img.shields.io/badge/R-C7975F?style=flat-square&logo=r&logoColor=white" />
+<img src="https://img.shields.io/badge/Haskell-C7975F?style=flat-square&logo=haskell&logoColor=white" />
+<img src="https://img.shields.io/badge/HTML5-AD7A45?style=flat-square&logo=html5&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=css&theme=dark" height="28" alt="CSS3" />
+<img src="https://img.shields.io/badge/React-AD7A45?style=flat-square&logo=react&logoColor=white" />
+<img src="https://img.shields.io/badge/Next.js-AD7A45?style=flat-square&logo=nextdotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Bootstrap-AD7A45?style=flat-square&logo=bootstrap&logoColor=white" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-AD7A45?style=flat-square&logo=tailwindcss&logoColor=white" />
+<img src="https://img.shields.io/badge/Styled_Components-AD7A45?style=flat-square&logo=styledcomponents&logoColor=white" />
+<img src="https://img.shields.io/badge/Material_UI-AD7A45?style=flat-square&logo=mui&logoColor=white" />
+<img src="https://img.shields.io/badge/Node.js-8B6239?style=flat-square&logo=nodedotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Express-8B6239?style=flat-square&logo=express&logoColor=white" />
+<img src="https://img.shields.io/badge/NestJS-8B6239?style=flat-square&logo=nestjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Laravel-8B6239?style=flat-square&logo=laravel&logoColor=white" />
+<img src="https://img.shields.io/badge/.NET-8B6239?style=flat-square&logo=dotnet&logoColor=white" />
+<img src="https://img.shields.io/badge/Flutter-6E4A26?style=flat-square&logo=flutter&logoColor=white" />
+<img src="https://img.shields.io/badge/Android_Studio-6E4A26?style=flat-square&logo=androidstudio&logoColor=white" />
+<img src="https://img.shields.io/badge/PostgreSQL-9C7A4A?style=flat-square&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/MongoDB-9C7A4A?style=flat-square&logo=mongodb&logoColor=white" />
+<img src="https://img.shields.io/badge/MySQL-9C7A4A?style=flat-square&logo=mysql&logoColor=white" />
+<img src="https://img.shields.io/badge/SQLite-9C7A4A?style=flat-square&logo=sqlite&logoColor=white" />
+<img src="https://img.shields.io/badge/Firebase-9C7A4A?style=flat-square&logo=firebase&logoColor=white" />
+<img src="https://img.shields.io/badge/Supabase-9C7A4A?style=flat-square&logo=supabase&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=aws&theme=dark" height="28" alt="AWS" />
+<img src="https://img.shields.io/badge/Docker-754F27?style=flat-square&logo=docker&logoColor=white" />
+<img src="https://img.shields.io/badge/Git-754F27?style=flat-square&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-754F27?style=flat-square&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitLab-754F27?style=flat-square&logo=gitlab&logoColor=white" />
+<img src="https://img.shields.io/badge/Jenkins-754F27?style=flat-square&logo=jenkins&logoColor=white" />
+<img src="https://img.shields.io/badge/Bash-754F27?style=flat-square&logo=gnubash&logoColor=white" />
+<img src="https://img.shields.io/badge/npm-754F27?style=flat-square&logo=npm&logoColor=white" />
+<img src="https://img.shields.io/badge/Figma-5A3D22?style=flat-square&logo=figma&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=xd&theme=dark" height="28" alt="Adobe XD" />
+<img src="https://skillicons.dev/icons?i=ps&theme=dark" height="28" alt="Photoshop" />
+<img src="https://skillicons.dev/icons?i=vscode&theme=dark" height="28" alt="VS Code" />
+<img src="https://img.shields.io/badge/Postman-4A3D30?style=flat-square&logo=postman&logoColor=white" />
+<img src="https://img.shields.io/badge/Eclipse-4A3D30?style=flat-square&logo=eclipseide&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=matlab&theme=dark" height="28" alt="MATLAB" />
+<img src="https://img.shields.io/badge/Notion-4A3D30?style=flat-square&logo=notion&logoColor=white" />
 </p>
 
 </td>
