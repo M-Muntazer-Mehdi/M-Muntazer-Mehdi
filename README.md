@@ -185,8 +185,6 @@ A cross-platform social travel app — trip planning and itinerary sharing, buil
 </tr>
 </table>
 
-<sub>MeetMyPro is in closed testing — no public link yet. Everything else above is live.</sub>
-
 <br/>
 
 <p align="center">
