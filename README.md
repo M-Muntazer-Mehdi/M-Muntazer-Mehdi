@@ -41,12 +41,13 @@
 </tr>
 </table>
 
+## Languages &amp; Tools
+
 <table>
 <tr>
 <td width="45%" valign="top">
 
 <p align="center">
-<b>Languages &amp; Tools</b><br/>
 <img src="https://img.shields.io/badge/JavaScript-C7975F?style=flat-square&logo=javascript&logoColor=white" />
 <img src="https://img.shields.io/badge/TypeScript-C7975F?style=flat-square&logo=typescript&logoColor=white" />
 <img src="https://img.shields.io/badge/Python-C7975F?style=flat-square&logo=python&logoColor=white" />
