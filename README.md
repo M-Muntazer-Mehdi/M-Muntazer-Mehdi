@@ -72,7 +72,7 @@
 <img src="https://img.shields.io/badge/Express-8B6239?style=flat-square&logo=express&logoColor=white" />
 <img src="https://img.shields.io/badge/NestJS-8B6239?style=flat-square&logo=nestjs&logoColor=white" />
 <img src="https://img.shields.io/badge/Laravel-8B6239?style=flat-square&logo=laravel&logoColor=white" />
-<img src="https://img.shields.io/badge/.NET-8B6239?style=flat-square&logo=dotnet&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=ps&theme=dark" height="28" alt="Photoshop" />
 <img src="https://img.shields.io/badge/Flutter-6E4A26?style=flat-square&logo=flutter&logoColor=white" />
 <img src="https://img.shields.io/badge/Android_Studio-6E4A26?style=flat-square&logo=androidstudio&logoColor=white" />
 <img src="https://img.shields.io/badge/PostgreSQL-9C7A4A?style=flat-square&logo=postgresql&logoColor=white" />
@@ -83,7 +83,7 @@
 <img src="https://img.shields.io/badge/Bash-754F27?style=flat-square&logo=gnubash&logoColor=white" />
 <img src="https://img.shields.io/badge/npm-754F27?style=flat-square&logo=npm&logoColor=white" />
 <img src="https://img.shields.io/badge/Figma-5A3D22?style=flat-square&logo=figma&logoColor=white" />
-<img src="https://skillicons.dev/icons?i=ps&theme=dark" height="28" alt="Photoshop" />
+<img src="https://img.shields.io/badge/.NET-8B6239?style=flat-square&logo=dotnet&logoColor=white" />
 <img src="https://skillicons.dev/icons?i=vscode&theme=dark" height="28" alt="VS Code" />
 <img src="https://img.shields.io/badge/Postman-4A3D30?style=flat-square&logo=postman&logoColor=white" />
 <img src="https://img.shields.io/badge/Eclipse-4A3D30?style=flat-square&logo=eclipseide&logoColor=white" />
