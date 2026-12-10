@@ -20,7 +20,12 @@
 
 <br/>
 
-<a href="mailto:muntazer.mehdi.rizvi@gmail.com"><img src="https://raw.githubusercontent.com/M-Muntazer-Mehdi/M-Muntazer-Mehdi/main/assets/icon-mail.svg" width="18" /></a>&nbsp;&nbsp;<a href="https://www.muntazermehdi.com/"><img src="https://raw.githubusercontent.com/M-Muntazer-Mehdi/M-Muntazer-Mehdi/main/assets/icon-globe.svg" width="18" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/muntazer-mehdi-721418291/"><img src="https://raw.githubusercontent.com/M-Muntazer-Mehdi/M-Muntazer-Mehdi/main/assets/icon-linkedin.svg" width="18" /></a>&nbsp;&nbsp;<a href="https://instagram.com/triple_m.r"><img src="https://raw.githubusercontent.com/M-Muntazer-Mehdi/M-Muntazer-Mehdi/main/assets/icon-instagram.svg" width="18" /></a>
+**Contact me**
+
+<img src="https://raw.githubusercontent.com/M-Muntazer-Mehdi/M-Muntazer-Mehdi/main/assets/icon-mail.svg" width="16" valign="middle" /> <a href="mailto:muntazer.mehdi.rizvi@gmail.com">muntazer.mehdi.rizvi@gmail.com</a>
+<img src="https://raw.githubusercontent.com/M-Muntazer-Mehdi/M-Muntazer-Mehdi/main/assets/icon-globe.svg" width="16" valign="middle" /> <a href="https://www.muntazermehdi.com/">muntazermehdi.com</a>
+<img src="https://raw.githubusercontent.com/M-Muntazer-Mehdi/M-Muntazer-Mehdi/main/assets/icon-linkedin.svg" width="16" valign="middle" /> <a href="https://www.linkedin.com/in/muntazer-mehdi-721418291/">linkedin.com/in/muntazer-mehdi-721418291</a>
+<img src="https://raw.githubusercontent.com/M-Muntazer-Mehdi/M-Muntazer-Mehdi/main/assets/icon-instagram.svg" width="16" valign="middle" /> <a href="https://instagram.com/triple_m.r">instagram.com/triple_m.r</a>
 
 </td>
 <td width="2%" align="center"><img src="https://img.shields.io/badge/-754F27?style=flat-square" width="4" height="190" /></td>
