@@ -13,17 +13,10 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/-D9A569?style=flat-square" width="10" /> **Schema-first design**
-<br/>Designing the data model and system boundaries before a line of UI: multi-tenant schemas, booking/escrow state machines, row-level security from day one
-
-<img src="https://img.shields.io/badge/-C7975F?style=flat-square" width="10" /> **Full-stack delivery**
-<br/>Shipping across the whole stack myself: backend APIs, mobile apps, and the web front end that sits on top of them
-
-<img src="https://img.shields.io/badge/-9C7A4A?style=flat-square" width="10" /> **Guarded LLM integration**
-<br/>Integrating LLMs with actual guardrails: tiered providers, verification passes, semantic de-duplication, not a single unguarded API call
-
-<img src="https://img.shields.io/badge/-754F27?style=flat-square" width="10" /> **Ships the fix, not a ticket**
-<br/>Staying with a feature after launch: real usage finds the edge cases, and I ship the fix, not a ticket
+- **Schema-first design.** Designing the data model and system boundaries before a line of UI: multi-tenant schemas, booking/escrow state machines, row-level security from day one
+- **Full-stack delivery.** Shipping across the whole stack myself: backend APIs, mobile apps, and the web front end that sits on top of them
+- **Guarded LLM integration.** Integrating LLMs with actual guardrails: tiered providers, verification passes, semantic de-duplication, not a single unguarded API call
+- **Ships the fix, not a ticket.** Staying with a feature after launch: real usage finds the edge cases, and I ship the fix, not a ticket
 
 <br/>
 
