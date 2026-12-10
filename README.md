@@ -45,11 +45,6 @@
 
 <table>
 <tr>
-<td width="48%" valign="top" align="center">
-
-<img src="https://raw.githubusercontent.com/M-Muntazer-Mehdi/M-Muntazer-Mehdi/main/assets/skills.svg" width="100%" alt="Skill depth" />
-
-</td>
 <td width="52%" valign="top">
 
 ### Languages &amp; Tools
@@ -104,6 +99,11 @@
 <img src="https://skillicons.dev/icons?i=matlab&theme=dark" height="28" alt="MATLAB" />
 <img src="https://img.shields.io/badge/Notion-4A3D30?style=flat-square&logo=notion&logoColor=white" />
 </p>
+
+</td>
+<td width="48%" valign="top" align="center">
+
+<img src="https://raw.githubusercontent.com/M-Muntazer-Mehdi/M-Muntazer-Mehdi/main/assets/skills.svg" width="100%" alt="Skill depth" />
 
 </td>
 </tr>
