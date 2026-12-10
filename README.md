@@ -23,10 +23,6 @@
 </p>
 
 <p align="center">
-<a href="https://info.flagcounter.com/x9st"><img src="https://s05.flagcounter.com/count2/x9st/bg_140F0A/txt_F2E9DC/border_754F27/columns_2/maxflags_10/viewers_0/labels_0/pageviews_0/flags_0/percent_0/" alt="Flag Counter" border="0" /></a>
-</p>
-
-<p align="center">
 <img src="https://img.shields.io/badge/NOW-C7975F?style=flat-square&labelColor=2B2420" />
 <img src="https://img.shields.io/badge/AI_integration_patterns-8B6239?style=flat-square" />
 <img src="https://img.shields.io/badge/Systems_architecture-9C7A4A?style=flat-square" />
