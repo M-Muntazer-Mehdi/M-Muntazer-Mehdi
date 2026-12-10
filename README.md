@@ -88,7 +88,6 @@
 <img src="https://img.shields.io/badge/Postman-4A3D30?style=flat-square&logo=postman&logoColor=white" />
 <img src="https://img.shields.io/badge/Eclipse-4A3D30?style=flat-square&logo=eclipseide&logoColor=white" />
 <img src="https://skillicons.dev/icons?i=matlab&theme=dark" height="28" alt="MATLAB" />
-<img src="https://img.shields.io/badge/Notion-4A3D30?style=flat-square&logo=notion&logoColor=white" />
 </p>
 
 </td>
@@ -104,6 +103,7 @@
 <img src="https://img.shields.io/badge/Supabase-9C7A4A?style=flat-square&logo=supabase&logoColor=white" />
 <img src="https://skillicons.dev/icons?i=aws&theme=dark" height="28" alt="AWS" />
 <img src="https://img.shields.io/badge/Docker-754F27?style=flat-square&logo=docker&logoColor=white" />
+<img src="https://img.shields.io/badge/Notion-4A3D30?style=flat-square&logo=notion&logoColor=white" />
 </p>
 
 </td>
