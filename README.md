@@ -19,20 +19,34 @@
 
 </td>
 <td width="2%" align="center"><img src="https://img.shields.io/badge/-754F27?style=flat-square" width="4" height="190" /></td>
-<td width="36%" valign="center">
+<td width="36%" valign="middle">
 
-<img src="https://komarev.com/ghpvc/?username=m-muntazer-mehdi&label=Profile+views&color=C7975F&style=flat-square" alt="Profile views" /><br/>
-<a href="mailto:muntazer.mehdi.rizvi@gmail.com"><img src="https://img.shields.io/badge/Email-8B6239?style=flat-square&logo=gmail&logoColor=white" /></a><br/>
-<a href="https://www.muntazermehdi.com/"><img src="https://img.shields.io/badge/Portfolio-9C7A4A?style=flat-square&logo=googlechrome&logoColor=white" /></a><br/>
-<a href="https://www.linkedin.com/in/muntazer-mehdi-721418291/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU%2BTGlua2VkSW48L3RpdGxlPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D&logoColor=white" alt="LinkedIn" /></a><br/>
-<a href="https://instagram.com/triple_m.r"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" /></a>
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=m-muntazer-mehdi&label=Profile+views&color=C7975F&style=flat-square" alt="Profile views" />
+</p>
 
-<br/><br/>
+<p align="center"><sub><b>CONNECT</b></sub></p>
 
-<img src="https://img.shields.io/badge/NOW-C7975F?style=flat-square&labelColor=2B2420" /><br/>
+<table align="center">
+<tr>
+<td align="center"><a href="mailto:muntazer.mehdi.rizvi@gmail.com"><img src="https://img.shields.io/badge/Email-8B6239?style=for-the-badge&logo=gmail&logoColor=white" /></a></td>
+<td align="center"><a href="https://www.muntazermehdi.com/"><img src="https://img.shields.io/badge/Portfolio-9C7A4A?style=for-the-badge&logo=googlechrome&logoColor=white" /></a></td>
+</tr>
+<tr>
+<td align="center"><a href="https://www.linkedin.com/in/muntazer-mehdi-721418291/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU%2BTGlua2VkSW48L3RpdGxlPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D&logoColor=white" /></a></td>
+<td align="center"><a href="https://instagram.com/triple_m.r"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a></td>
+</tr>
+</table>
+
+<p align="center"><img src="https://img.shields.io/badge/-754F27?style=flat-square" width="90%" height="3" /></p>
+
+<p align="center"><sub><b>NOW</b></sub></p>
+
+<p align="center">
 <img src="https://img.shields.io/badge/AI_integration_patterns-8B6239?style=flat-square" /><br/>
 <img src="https://img.shields.io/badge/Systems_architecture-9C7A4A?style=flat-square" /><br/>
 <img src="https://img.shields.io/badge/Agent_workflows-754F27?style=flat-square" />
+</p>
 
 </td>
 </tr>
