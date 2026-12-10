@@ -95,7 +95,7 @@
 
 <img src="https://raw.githubusercontent.com/M-Muntazer-Mehdi/M-Muntazer-Mehdi/main/assets/skills.svg" width="100%" alt="Skill depth" />
 
-<p align="center">
+<p align="left">
 <img src="https://img.shields.io/badge/MongoDB-9C7A4A?style=flat-square&logo=mongodb&logoColor=white" />
 <img src="https://img.shields.io/badge/MySQL-9C7A4A?style=flat-square&logo=mysql&logoColor=white" />
 <img src="https://img.shields.io/badge/SQLite-9C7A4A?style=flat-square&logo=sqlite&logoColor=white" />
