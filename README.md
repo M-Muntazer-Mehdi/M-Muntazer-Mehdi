@@ -9,25 +9,38 @@
 <tr>
 <td width="62%" valign="top">
 
-> 👋 I'm a full-stack software engineer who turns an ambiguous problem into a shipped system, usually one engineer, start to finish.
+<img src="https://komarev.com/ghpvc/?username=m-muntazer-mehdi&label=Profile+views&color=C7975F&style=flat-square" alt="Profile views" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/-D9A569?style=flat-square" width="4" />&nbsp;<b>Schema-first design</b><br/>
+<sub>Designing the data model and system boundaries before a line of UI: multi-tenant schemas, booking/escrow state machines, row-level security from day one</sub>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/-C7975F?style=flat-square" width="4" />&nbsp;<b>Full-stack delivery</b><br/>
+<sub>Shipping across the whole stack myself: backend APIs, mobile apps, and the web front end that sits on top of them</sub>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/-9C7A4A?style=flat-square" width="4" />&nbsp;<b>Guarded LLM integration</b><br/>
+<sub>Integrating LLMs with actual guardrails: tiered providers, verification passes, semantic de-duplication, not a single unguarded API call</sub>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/-754F27?style=flat-square" width="4" />&nbsp;<b>Ships the fix, not a ticket</b><br/>
+<sub>Staying with a feature after launch: real usage finds the edge cases, and I ship the fix, not a ticket</sub>
+
+<br/><br/>
+
+<a href="mailto:muntazer.mehdi.rizvi@gmail.com"><img src="https://raw.githubusercontent.com/M-Muntazer-Mehdi/M-Muntazer-Mehdi/main/assets/icon-mail.svg" width="18" /></a>&nbsp;&nbsp;<a href="https://www.muntazermehdi.com/"><img src="https://raw.githubusercontent.com/M-Muntazer-Mehdi/M-Muntazer-Mehdi/main/assets/icon-globe.svg" width="18" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/muntazer-mehdi-721418291/"><img src="https://raw.githubusercontent.com/M-Muntazer-Mehdi/M-Muntazer-Mehdi/main/assets/icon-linkedin.svg" width="18" /></a>&nbsp;&nbsp;<a href="https://instagram.com/triple_m.r"><img src="https://raw.githubusercontent.com/M-Muntazer-Mehdi/M-Muntazer-Mehdi/main/assets/icon-instagram.svg" width="18" /></a>
 
 </td>
 <td width="2%" align="center"><img src="https://img.shields.io/badge/-754F27?style=flat-square" width="4" height="190" /></td>
 <td width="36%" valign="top">
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=m-muntazer-mehdi&label=Profile+views&color=C7975F&style=flat-square" alt="Profile views" />
-</p>
-
-<p align="center">
 <img src="https://raw.githubusercontent.com/M-Muntazer-Mehdi/M-Muntazer-Mehdi/main/assets/intro-card.svg" width="100%" alt="" />
-</p>
-
-<p align="center">
-<a href="mailto:muntazer.mehdi.rizvi@gmail.com"><img src="https://raw.githubusercontent.com/M-Muntazer-Mehdi/M-Muntazer-Mehdi/main/assets/icon-mail.svg" width="18" /></a>&nbsp;&nbsp;
-<a href="https://www.muntazermehdi.com/"><img src="https://raw.githubusercontent.com/M-Muntazer-Mehdi/M-Muntazer-Mehdi/main/assets/icon-globe.svg" width="18" /></a>&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/muntazer-mehdi-721418291/"><img src="https://raw.githubusercontent.com/M-Muntazer-Mehdi/M-Muntazer-Mehdi/main/assets/icon-linkedin.svg" width="18" /></a>&nbsp;&nbsp;
-<a href="https://instagram.com/triple_m.r"><img src="https://raw.githubusercontent.com/M-Muntazer-Mehdi/M-Muntazer-Mehdi/main/assets/icon-instagram.svg" width="18" /></a>
 </p>
 
 </td>
