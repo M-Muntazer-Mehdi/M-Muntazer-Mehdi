@@ -59,8 +59,8 @@
 <img src="https://img.shields.io/badge/Dart-C7975F?style=flat-square&logo=dart&logoColor=white" />
 <img src="https://img.shields.io/badge/R-C7975F?style=flat-square&logo=r&logoColor=white" />
 <img src="https://img.shields.io/badge/Haskell-C7975F?style=flat-square&logo=haskell&logoColor=white" />
-<img src="https://img.shields.io/badge/HTML5-AD7A45?style=flat-square&logo=html5&logoColor=white" />
 <img src="https://skillicons.dev/icons?i=css&theme=dark" height="28" alt="CSS3" />
+<img src="https://img.shields.io/badge/HTML5-AD7A45?style=flat-square&logo=html5&logoColor=white" />
 <img src="https://img.shields.io/badge/React-AD7A45?style=flat-square&logo=react&logoColor=white" />
 <img src="https://img.shields.io/badge/Next.js-AD7A45?style=flat-square&logo=nextdotjs&logoColor=white" />
 <img src="https://img.shields.io/badge/Bootstrap-AD7A45?style=flat-square&logo=bootstrap&logoColor=white" />
