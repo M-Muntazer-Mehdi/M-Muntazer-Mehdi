@@ -5,6 +5,10 @@
 
 </div>
 
+<table>
+<tr>
+<td width="62%" valign="top">
+
 > 👋 I'm a full-stack software engineer who turns an ambiguous problem into a shipped system — usually one engineer, start to finish.
 >
 > **What that's meant in practice:**
@@ -13,21 +17,26 @@
 > - Integrating LLMs with actual guardrails — tiered providers, verification passes, semantic de-duplication — not a single unguarded API call
 > - Staying with a feature after launch: real usage finds the edge cases, and I ship the fix, not a ticket
 
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=m-muntazer-mehdi&label=Profile+views&color=C7975F&style=flat-square" alt="Profile views" />
-&nbsp;
-<a href="mailto:muntazer.mehdi.rizvi@gmail.com"><img src="https://img.shields.io/badge/Email-8B6239?style=flat-square&logo=gmail&logoColor=white" /></a>
-<a href="https://www.muntazermehdi.com/"><img src="https://img.shields.io/badge/Portfolio-9C7A4A?style=flat-square&logo=googlechrome&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/muntazer-mehdi-721418291/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU%2BTGlua2VkSW48L3RpdGxlPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://instagram.com/triple_m.r"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" /></a>
-</p>
+</td>
+<td width="2%" align="center"><img src="https://img.shields.io/badge/-754F27?style=flat-square" width="4" height="190" /></td>
+<td width="36%" valign="center">
 
-<p align="center">
-<img src="https://img.shields.io/badge/NOW-C7975F?style=flat-square&labelColor=2B2420" />
-<img src="https://img.shields.io/badge/AI_integration_patterns-8B6239?style=flat-square" />
-<img src="https://img.shields.io/badge/Systems_architecture-9C7A4A?style=flat-square" />
+<img src="https://komarev.com/ghpvc/?username=m-muntazer-mehdi&label=Profile+views&color=C7975F&style=flat-square" alt="Profile views" /><br/>
+<a href="mailto:muntazer.mehdi.rizvi@gmail.com"><img src="https://img.shields.io/badge/Email-8B6239?style=flat-square&logo=gmail&logoColor=white" /></a><br/>
+<a href="https://www.muntazermehdi.com/"><img src="https://img.shields.io/badge/Portfolio-9C7A4A?style=flat-square&logo=googlechrome&logoColor=white" /></a><br/>
+<a href="https://www.linkedin.com/in/muntazer-mehdi-721418291/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU%2BTGlua2VkSW48L3RpdGxlPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D&logoColor=white" alt="LinkedIn" /></a><br/>
+<a href="https://instagram.com/triple_m.r"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" /></a>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/NOW-C7975F?style=flat-square&labelColor=2B2420" /><br/>
+<img src="https://img.shields.io/badge/AI_integration_patterns-8B6239?style=flat-square" /><br/>
+<img src="https://img.shields.io/badge/Systems_architecture-9C7A4A?style=flat-square" /><br/>
 <img src="https://img.shields.io/badge/Agent_workflows-754F27?style=flat-square" />
-</p>
+
+</td>
+</tr>
+</table>
 
 <br/>
 
