@@ -99,9 +99,9 @@
 <img src="https://img.shields.io/badge/SQLite-9C7A4A?style=flat-square&logo=sqlite&logoColor=white" />
 <img src="https://img.shields.io/badge/Firebase-9C7A4A?style=flat-square&logo=firebase&logoColor=white" />
 <img src="https://img.shields.io/badge/Supabase-9C7A4A?style=flat-square&logo=supabase&logoColor=white" />
-<img src="https://img.shields.io/badge/Notion-4A3D30?style=flat-square&logo=notion&logoColor=white" />
-<img src="https://img.shields.io/badge/.NET-8B6239?style=flat-square&logo=dotnet&logoColor=white" />
 <img src="https://skillicons.dev/icons?i=aws&theme=dark" height="28" alt="AWS" />
+<img src="https://img.shields.io/badge/.NET-8B6239?style=flat-square&logo=dotnet&logoColor=white" />
+<img src="https://img.shields.io/badge/Notion-4A3D30?style=flat-square&logo=notion&logoColor=white" />
 <img src="https://skillicons.dev/icons?i=vscode&theme=dark" height="28" alt="VS Code" />
 </p>
 
