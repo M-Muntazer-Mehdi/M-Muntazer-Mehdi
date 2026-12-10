@@ -45,7 +45,7 @@
 
 <table>
 <tr>
-<td width="52%" valign="top">
+<td width="45%" valign="top">
 
 ### Languages &amp; Tools
 
@@ -101,7 +101,7 @@
 </p>
 
 </td>
-<td width="48%" valign="top" align="center">
+<td width="55%" valign="top" align="center">
 
 <img src="https://raw.githubusercontent.com/M-Muntazer-Mehdi/M-Muntazer-Mehdi/main/assets/skills.svg" width="100%" alt="Skill depth" />
 
