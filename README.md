@@ -39,9 +39,6 @@
 
 </td>
 </tr>
-</table>
-
-<table>
 <tr>
 <td width="43%" valign="top">
 
