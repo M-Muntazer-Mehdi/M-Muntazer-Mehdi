@@ -1,0 +1,121 @@
+<svg width="300" height="634" viewBox="0 0 300 634" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#140f0a"/>
+      <stop offset="100%" stop-color="#1c150e"/>
+    </linearGradient>
+    <radialGradient id="meshA" cx="85%" cy="4%" r="55%">
+      <stop offset="0%" stop-color="#d9a569" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#d9a569" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="meshB" cx="6%" cy="98%" r="45%">
+      <stop offset="0%" stop-color="#6b4423" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#6b4423" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e9d3ac"/>
+      <stop offset="50%" stop-color="#c7975f"/>
+      <stop offset="100%" stop-color="#6e4a26"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#ffffff" stroke-opacity="0.025" stroke-width="1"/>
+    </pattern>
+    <filter id="cubeShadow" x="-80%" y="-80%" width="260%" height="260%">
+      <feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+    <filter id="softBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+  </defs>
+
+  <rect width="300" height="634" rx="14" fill="url(#bg)"/>
+  <rect width="300" height="634" rx="14" fill="url(#grid)"/>
+  <rect width="300" height="634" rx="14" fill="url(#meshA)"/>
+  <rect width="300" height="634" rx="14" fill="url(#meshB)"/>
+  <rect x="0.75" y="0.75" width="298.5" height="632.5" rx="13.5" fill="none" stroke="#3a2d20" stroke-width="1.5"/>
+
+  <!-- tagline, same color theme as CURRENTLY SHIPPING -->
+  <text x="150" y="46" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" fill="#d9a569">Full-Stack &amp; Mobile Engineer</text>
+
+  <!-- what that's meant in practice -->
+  <g font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#b8a68c">
+    <g transform="translate(28,74)">
+      <path d="M0 6 L6 0 L12 6 L6 12 Z" fill="#d9a569"/>
+      <text x="22" y="12">Designing the data model and system</text>
+      <text x="22" y="28">boundaries before a line of UI:</text>
+      <text x="22" y="44">multi-tenant schemas, booking/escrow</text>
+      <text x="22" y="60">state machines, row-level security</text>
+      <text x="22" y="76">from day one</text>
+    </g>
+    <g transform="translate(28,164)">
+      <path d="M0 6 L6 0 L12 6 L6 12 Z" fill="#c7975f"/>
+      <text x="22" y="12">Shipping across the whole stack myself:</text>
+      <text x="22" y="28">backend APIs, mobile apps, and the web</text>
+      <text x="22" y="44">front end that sits on top of them</text>
+    </g>
+    <g transform="translate(28,222)">
+      <path d="M0 6 L6 0 L12 6 L6 12 Z" fill="#9c7a4a"/>
+      <text x="22" y="12">Integrating LLMs with actual guardrails:</text>
+      <text x="22" y="28">tiered providers, verification passes,</text>
+      <text x="22" y="44">semantic de-duplication, not a single</text>
+      <text x="22" y="60">unguarded API call</text>
+    </g>
+    <g transform="translate(28,296)">
+      <path d="M0 6 L6 0 L12 6 L6 12 Z" fill="#754f27"/>
+      <text x="22" y="12">Staying with a feature after launch: real</text>
+      <text x="22" y="28">usage finds the edge cases, and I ship</text>
+      <text x="22" y="44">the fix, not a ticket</text>
+    </g>
+  </g>
+
+  <!-- floating 3D cube cluster -->
+  <g transform="translate(150,364)">
+    <ellipse cx="0" cy="56" rx="78" ry="14" fill="#000000" opacity="0.4" filter="url(#softBlur)"/>
+  </g>
+
+  <g filter="url(#cubeShadow)">
+    <g transform="translate(108,351)">
+      <animateTransform attributeName="transform" type="translate" values="108,351; 108,343; 108,351" dur="3.6s" repeatCount="indefinite"/>
+      <path d="M 0,-34 L 30,-17 L 0,0 L -30,-17 Z" fill="#efdebb"/>
+      <path d="M -30,-17 L 0,0 L 0,34 L -30,17 Z" fill="#cdab79"/>
+      <path d="M 30,-17 L 0,0 L 0,34 L 30,17 Z" fill="#9c7a4a"/>
+      <path d="M 0,-34 L 30,-17 L 0,0 L -30,-17 Z" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="1"/>
+    </g>
+    <g transform="translate(176,321)">
+      <animateTransform attributeName="transform" type="translate" values="176,321; 176,313; 176,321" dur="4.1s" repeatCount="indefinite"/>
+      <path d="M 0,-34 L 30,-17 L 0,0 L -30,-17 Z" fill="#d7ab6f"/>
+      <path d="M -30,-17 L 0,0 L 0,34 L -30,17 Z" fill="#ad7a45"/>
+      <path d="M 30,-17 L 0,0 L 0,34 L 30,17 Z" fill="#754f27"/>
+      <path d="M 0,-34 L 30,-17 L 0,0 L -30,-17 Z" fill="none" stroke="#ffffff" stroke-opacity="0.3" stroke-width="1"/>
+    </g>
+    <g transform="translate(150,389)">
+      <animateTransform attributeName="transform" type="translate" values="150,389; 150,381; 150,389" dur="3.1s" repeatCount="indefinite"/>
+      <path d="M 0,-34 L 30,-17 L 0,0 L -30,-17 Z" fill="#524539"/>
+      <path d="M -30,-17 L 0,0 L 0,34 L -30,17 Z" fill="#2e2620"/>
+      <path d="M 30,-17 L 0,0 L 0,34 L 30,17 Z" fill="#161210"/>
+      <path d="M 0,-34 L 30,-17 L 0,0 L -30,-17 Z" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1"/>
+    </g>
+  </g>
+
+  <!-- divider -->
+  <rect x="40" y="455" width="220" height="2" fill="url(#accentLine)"/>
+
+  <!-- status, no bullet -->
+  <text x="150" y="483" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700" letter-spacing="1.5" fill="#d9a569">CURRENTLY SHIPPING</text>
+
+  <!-- interest tags, stacked -->
+  <g font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="600">
+    <g transform="translate(150,505)">
+      <rect x="-82" y="0" width="164" height="28" rx="14" fill="#1c150f" stroke="#4a3d30"/>
+      <text x="0" y="18" text-anchor="middle" fill="#d8c9b5">AI integration patterns</text>
+    </g>
+    <g transform="translate(150,541)">
+      <rect x="-76" y="0" width="152" height="28" rx="14" fill="#1c150f" stroke="#4a3d30"/>
+      <text x="0" y="18" text-anchor="middle" fill="#d8c9b5">Systems architecture</text>
+    </g>
+    <g transform="translate(150,577)">
+      <rect x="-62" y="0" width="124" height="28" rx="14" fill="#1c150f" stroke="#4a3d30"/>
+      <text x="0" y="18" text-anchor="middle" fill="#d8c9b5">Agent workflows</text>
+    </g>
+  </g>
+</svg>
