@@ -18,8 +18,6 @@
 - **Guarded LLM integration.** Integrating LLMs with actual guardrails: tiered providers, verification passes, semantic de-duplication, not a single unguarded API call
 - **Ships the fix, not a ticket.** Staying with a feature after launch: real usage finds the edge cases, and I ship the fix, not a ticket
 
-<br/>
-
 **Contact me**
 
 <p>
